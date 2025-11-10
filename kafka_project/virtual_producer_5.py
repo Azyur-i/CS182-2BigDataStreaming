@@ -40,7 +40,7 @@ if __name__ == "__main__":
         total = car + bus + truck + jeepney + bike + tryke + others
 
         #send data
-        message["timeuuid_id"] = str(time_uuid.utctime())
+        message["timeuuid_id"] = str(uuid.uuid1())
         message["lgu_code"] = '1200'
         message["sensor_id"] = 'sensor_5'
         message["date_saved"] = str(date_today.strftime('%m/%d/%Y'))

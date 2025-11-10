@@ -3,29 +3,26 @@
 from kafka import KafkaConsumer
 from cassandra.cluster import Cluster
 from json import loads
+import uuid
 
-KAFKA_TOPIC = 'counts'  # same topic as producers
+KAFKA_TOPIC = 'counts'
 KAFKA_BOOTSTRAP_SERVERS = ['127.0.0.1:9092']
 
-# Cassandra settings
 CASSANDRA_HOSTS = ['127.0.0.1']
-KEYSPACE = 'vehicle_data'
-TABLE = 'sensor_counts'
+KEYSPACE = 'vehiclecounts'
+TABLE = 'vehicle_data'
 
 def main():
-    # Connect to Cassandra
     cluster = Cluster(CASSANDRA_HOSTS)
     session = cluster.connect(KEYSPACE)
 
-    # Prepare insert statement
     insert_stmt = session.prepare(f"""
         INSERT INTO {TABLE} (
-            timeuuid_id, lgu_code, sensor_id, date_saved, time_saved,
-            total, car, bus, truck, jeepney, bike, tryke, others
-        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            sensor_id, timeuuid_id, lgu_code, total,
+            car, bus, truck, jeepney, bike, tryke, others
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
     """)
 
-    # Connect to Kafka
     consumer = KafkaConsumer(
         KAFKA_TOPIC,
         bootstrap_servers=KAFKA_BOOTSTRAP_SERVERS,
@@ -36,16 +33,13 @@ def main():
 
     print("Kafka to Cassandra pipeline started...")
 
-    # Fetch messages from Kafka and insert into Cassandra
     for message in consumer:
         msg = message.value
 
         session.execute(insert_stmt, (
-            msg['timeuuid_id'],
-            msg['lgu_code'],
             msg['sensor_id'],
-            msg['date_saved'],
-            msg['time_saved'],
+            uuid.UUID(msg['timeuuid_id']),
+            msg['lgu_code'],
             msg['total'],
             msg['car'],
             msg['bus'],
@@ -56,7 +50,7 @@ def main():
             msg['others']
         ))
 
-        print(f"Inserted: {msg['sensor_id']} at {msg['time_saved']}")
+        print(f"Inserted: {msg['sensor_id']} at {msg['timeuuid_id']}")
 
 if __name__ == "__main__":
     main()
