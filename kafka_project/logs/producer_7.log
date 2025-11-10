@@ -921,4 +921,61 @@ Message:  {'timeuuid_id': 'b7303c90-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1
 Preparing message: 460
 Message:  {'timeuuid_id': 'b7303c91-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_7', 'date_saved': '11/11/2025', 'time_saved': '05:32:11', 'total': 14, 'car': 4, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 5, 'tryke': 0, 'others': 1}
 Preparing message: 461
-Message:  
+Message:  {'timeuuid_id': 'b862e8ce-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_7', 'date_saved': '11/11/2025', 'time_saved': '05:32:12', 'total': 8, 'car': 1, 'bus': 2, 'truck': 2, 'jeepney': 0, 'bike': 2, 'tryke': 0, 'others': 1}
+Preparing message: 462
+Message:  {'timeuuid_id': 'b862e8cf-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_7', 'date_saved': '11/11/2025', 'time_saved': '05:32:13', 'total': 10, 'car': 0, 'bus': 2, 'truck': 1, 'jeepney': 2, 'bike': 2, 'tryke': 2, 'others': 1}
+Preparing message: 463
+Message:  {'timeuuid_id': 'b9959d2c-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_7', 'date_saved': '11/11/2025', 'time_saved': '05:32:14', 'total': 11, 'car': 3, 'bus': 2, 'truck': 2, 'jeepney': 2, 'bike': 0, 'tryke': 1, 'others': 1}
+Preparing message: 464
+Message:  {'timeuuid_id': 'b9959d2d-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_7', 'date_saved': '11/11/2025', 'time_saved': '05:32:15', 'total': 7, 'car': 2, 'bus': 1, 'truck': 2, 'jeepney': 2, 'bike': 0, 'tryke': 0, 'others': 0}
+Preparing message: 465
+Message:  {'timeuuid_id': 'bac82246-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_7', 'date_saved': '11/11/2025', 'time_saved': '05:32:16', 'total': 10, 'car': 4, 'bus': 0, 'truck': 2, 'jeepney': 0, 'bike': 3, 'tryke': 1, 'others': 0}
+Preparing message: 466
+Message:  {'timeuuid_id': 'bac82247-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_7', 'date_saved': '11/11/2025', 'time_saved': '05:32:17', 'total': 12, 'car': 0, 'bus': 2, 'truck': 2, 'jeepney': 2, 'bike': 4, 'tryke': 1, 'others': 1}
+Preparing message: 467
+Message:  {'timeuuid_id': 'bbfadc9e-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_7', 'date_saved': '11/11/2025', 'time_saved': '05:32:18', 'total': 10, 'car': 3, 'bus': 2, 'truck': 0, 'jeepney': 0, 'bike': 4, 'tryke': 1, 'others': 0}
+Preparing message: 468
+Message:  {'timeuuid_id': 'bbfadc9f-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_7', 'date_saved': '11/11/2025', 'time_saved': '05:32:19', 'total': 9, 'car': 2, 'bus': 0, 'truck': 1, 'jeepney': 0, 'bike': 2, 'tryke': 3, 'others': 1}
+Preparing message: 469
+Message:  {'timeuuid_id': 'bd2d90a2-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_7', 'date_saved': '11/11/2025', 'time_saved': '05:32:20', 'total': 11, 'car': 1, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 4, 'tryke': 1, 'others': 2}
+Preparing message: 470
+Message:  {'timeuuid_id': 'bd2d90a3-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_7', 'date_saved': '11/11/2025', 'time_saved': '05:32:21', 'total': 9, 'car': 1, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 3, 'tryke': 2, 'others': 2}
+Preparing message: 471
+Message:  {'timeuuid_id': 'be5ff514-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_7', 'date_saved': '11/11/2025', 'time_saved': '05:32:22', 'total': 12, 'car': 4, 'bus': 0, 'truck': 2, 'jeepney': 2, 'bike': 2, 'tryke': 2, 'others': 0}
+Preparing message: 472
+Message:  {'timeuuid_id': 'be5ff515-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_7', 'date_saved': '11/11/2025', 'time_saved': '05:32:23', 'total': 13, 'car': 2, 'bus': 1, 'truck': 2, 'jeepney': 0, 'bike': 5, 'tryke': 3, 'others': 0}
+Preparing message: 473
+Message:  {'timeuuid_id': 'bf92a922-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_7', 'date_saved': '11/11/2025', 'time_saved': '05:32:24', 'total': 5, 'car': 0, 'bus': 0, 'truck': 0, 'jeepney': 0, 'bike': 2, 'tryke': 1, 'others': 2}
+Preparing message: 474
+Message:  {'timeuuid_id': 'bf92a923-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_7', 'date_saved': '11/11/2025', 'time_saved': '05:32:25', 'total': 13, 'car': 3, 'bus': 0, 'truck': 2, 'jeepney': 1, 'bike': 2, 'tryke': 3, 'others': 2}
+Preparing message: 475
+Message:  {'timeuuid_id': 'c0c56b9a-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_7', 'date_saved': '11/11/2025', 'time_saved': '05:32:26', 'total': 8, 'car': 0, 'bus': 1, 'truck': 0, 'jeepney': 2, 'bike': 4, 'tryke': 0, 'others': 1}
+Preparing message: 476
+Message:  {'timeuuid_id': 'c0c56b9b-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_7', 'date_saved': '11/11/2025', 'time_saved': '05:32:27', 'total': 6, 'car': 1, 'bus': 2, 'truck': 0, 'jeepney': 0, 'bike': 2, 'tryke': 1, 'others': 0}
+Preparing message: 477
+Message:  {'timeuuid_id': 'c1f8109e-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_7', 'date_saved': '11/11/2025', 'time_saved': '05:32:28', 'total': 10, 'car': 3, 'bus': 2, 'truck': 0, 'jeepney': 2, 'bike': 0, 'tryke': 3, 'others': 0}
+Preparing message: 478
+Message:  {'timeuuid_id': 'c1f8109f-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_7', 'date_saved': '11/11/2025', 'time_saved': '05:32:29', 'total': 11, 'car': 4, 'bus': 2, 'truck': 0, 'jeepney': 2, 'bike': 1, 'tryke': 1, 'others': 1}
+Preparing message: 479
+Message:  {'timeuuid_id': 'c32ad65e-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_7', 'date_saved': '11/11/2025', 'time_saved': '05:32:30', 'total': 4, 'car': 0, 'bus': 2, 'truck': 2, 'jeepney': 0, 'bike': 0, 'tryke': 0, 'others': 0}
+Preparing message: 480
+Message:  {'timeuuid_id': 'c32ad65f-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_7', 'date_saved': '11/11/2025', 'time_saved': '05:32:31', 'total': 10, 'car': 3, 'bus': 1, 'truck': 2, 'jeepney': 0, 'bike': 0, 'tryke': 2, 'others': 2}
+Preparing message: 481
+Message:  {'timeuuid_id': 'c45d9f0c-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_7', 'date_saved': '11/11/2025', 'time_saved': '05:32:32', 'total': 9, 'car': 0, 'bus': 0, 'truck': 1, 'jeepney': 2, 'bike': 3, 'tryke': 1, 'others': 2}
+Preparing message: 482
+Message:  {'timeuuid_id': 'c45d9f0d-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_7', 'date_saved': '11/11/2025', 'time_saved': '05:32:33', 'total': 9, 'car': 1, 'bus': 0, 'truck': 2, 'jeepney': 0, 'bike': 3, 'tryke': 2, 'others': 1}
+Preparing message: 483
+Message:  {'timeuuid_id': 'c5905220-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_7', 'date_saved': '11/11/2025', 'time_saved': '05:32:34', 'total': 11, 'car': 3, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 3, 'tryke': 0, 'others': 2}
+Preparing message: 484
+Message:  {'timeuuid_id': 'c5905221-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_7', 'date_saved': '11/11/2025', 'time_saved': '05:32:35', 'total': 12, 'car': 2, 'bus': 1, 'truck': 0, 'jeepney': 1, 'bike': 5, 'tryke': 3, 'others': 0}
+Preparing message: 485
+Message:  {'timeuuid_id': 'c6c30700-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_7', 'date_saved': '11/11/2025', 'time_saved': '05:32:36', 'total': 5, 'car': 0, 'bus': 1, 'truck': 1, 'jeepney': 0, 'bike': 1, 'tryke': 2, 'others': 0}
+Preparing message: 486
+Message:  {'timeuuid_id': 'c6c30701-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_7', 'date_saved': '11/11/2025', 'time_saved': '05:32:37', 'total': 13, 'car': 0, 'bus': 1, 'truck': 1, 'jeepney': 1, 'bike': 5, 'tryke': 3, 'others': 2}
+Preparing message: 487
+Message:  {'timeuuid_id': 'c7f5ba0a-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_7', 'date_saved': '11/11/2025', 'time_saved': '05:32:38', 'total': 10, 'car': 1, 'bus': 1, 'truck': 2, 'jeepney': 2, 'bike': 1, 'tryke': 3, 'others': 0}
+Preparing message: 488
+Message:  {'timeuuid_id': 'c7f5ba0b-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_7', 'date_saved': '11/11/2025', 'time_saved': '05:32:39', 'total': 7, 'car': 2, 'bus': 1, 'truck': 0, 'jeepney': 1, 'bike': 3, 'tryke': 0, 'others': 0}
+Preparing message: 489
+Message:  {'timeuuid_id': 'c9286e86-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_7', 'date_saved': '11/11/2025', 'time_saved': '05:32:40', 'total': 10, 'car': 4, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 2, 'tryke': 1, 'others': 2}
+Preparing message: 490
