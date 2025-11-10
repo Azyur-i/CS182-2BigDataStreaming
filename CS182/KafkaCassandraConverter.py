@@ -4,7 +4,6 @@ from kafka import KafkaConsumer
 from cassandra.cluster import Cluster
 from json import loads
 
-# Kafka settings
 KAFKA_TOPIC = 'counts'  # same topic as producers
 KAFKA_BOOTSTRAP_SERVERS = ['127.0.0.1:9092']
 
