@@ -1,981 +1,348 @@
 nohup: ignoring input
 Kafka Producer Application Started ... 
 Preparing message: 1
-Message:  {'timeuuid_id': 'a4da47a8-be7b-11f0-b57a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:24:30', 'total': 14, 'car': 3, 'bus': 2, 'truck': 2, 'jeepney': 2, 'bike': 1, 'tryke': 2, 'others': 2}
+Message:  {'timeuuid_id': 'a0a81e7e-be7d-11f0-b629-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:38:42', 'total': 13, 'car': 4, 'bus': 2, 'truck': 0, 'jeepney': 2, 'bike': 3, 'tryke': 0, 'others': 2}
 Preparing message: 2
-Message:  {'timeuuid_id': 'a4da47a9-be7b-11f0-b57a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:24:31', 'total': 14, 'car': 3, 'bus': 1, 'truck': 0, 'jeepney': 2, 'bike': 4, 'tryke': 3, 'others': 1}
+Message:  {'timeuuid_id': 'a0a81e7f-be7d-11f0-b629-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:38:43', 'total': 13, 'car': 3, 'bus': 2, 'truck': 0, 'jeepney': 0, 'bike': 5, 'tryke': 1, 'others': 2}
 Preparing message: 3
-Message:  {'timeuuid_id': 'a61b4c70-be7b-11f0-b57c-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:24:32', 'total': 9, 'car': 3, 'bus': 0, 'truck': 0, 'jeepney': 0, 'bike': 4, 'tryke': 1, 'others': 1}
+Message:  {'timeuuid_id': 'a1e929a4-be7d-11f0-b62b-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:38:44', 'total': 9, 'car': 2, 'bus': 0, 'truck': 2, 'jeepney': 1, 'bike': 0, 'tryke': 3, 'others': 1}
 Preparing message: 4
-Message:  {'timeuuid_id': 'a61b4c71-be7b-11f0-b57c-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:24:33', 'total': 13, 'car': 4, 'bus': 2, 'truck': 2, 'jeepney': 0, 'bike': 3, 'tryke': 0, 'others': 2}
+Message:  {'timeuuid_id': 'a1e929a5-be7d-11f0-b62b-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:38:45', 'total': 11, 'car': 1, 'bus': 0, 'truck': 1, 'jeepney': 2, 'bike': 2, 'tryke': 3, 'others': 2}
 Preparing message: 5
-Message:  {'timeuuid_id': 'a74dffca-be7b-11f0-b57f-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:24:34', 'total': 11, 'car': 3, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 1, 'tryke': 2, 'others': 1}
+Message:  {'timeuuid_id': 'a31bdc0e-be7d-11f0-b62f-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:38:46', 'total': 11, 'car': 0, 'bus': 1, 'truck': 0, 'jeepney': 1, 'bike': 4, 'tryke': 3, 'others': 2}
 Preparing message: 6
-Message:  {'timeuuid_id': 'a74dffcb-be7b-11f0-b57f-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:24:35', 'total': 11, 'car': 2, 'bus': 1, 'truck': 0, 'jeepney': 2, 'bike': 1, 'tryke': 3, 'others': 2}
+Message:  {'timeuuid_id': 'a31bdc0f-be7d-11f0-b62f-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:38:47', 'total': 11, 'car': 4, 'bus': 1, 'truck': 1, 'jeepney': 2, 'bike': 1, 'tryke': 0, 'others': 2}
 Preparing message: 7
-Message:  {'timeuuid_id': 'a880b3ec-be7b-11f0-b581-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:24:36', 'total': 6, 'car': 0, 'bus': 1, 'truck': 1, 'jeepney': 2, 'bike': 1, 'tryke': 0, 'others': 1}
+Message:  {'timeuuid_id': 'a44e904e-be7d-11f0-b632-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:38:48', 'total': 8, 'car': 3, 'bus': 0, 'truck': 0, 'jeepney': 0, 'bike': 0, 'tryke': 3, 'others': 2}
 Preparing message: 8
-Message:  {'timeuuid_id': 'a880b3ed-be7b-11f0-b581-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:24:37', 'total': 8, 'car': 1, 'bus': 1, 'truck': 1, 'jeepney': 0, 'bike': 1, 'tryke': 2, 'others': 2}
+Message:  {'timeuuid_id': 'a44e904f-be7d-11f0-b632-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:38:49', 'total': 15, 'car': 4, 'bus': 2, 'truck': 2, 'jeepney': 1, 'bike': 2, 'tryke': 2, 'others': 2}
 Preparing message: 9
-Message:  {'timeuuid_id': 'a9b2bac6-be7b-11f0-b581-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:24:38', 'total': 14, 'car': 2, 'bus': 2, 'truck': 1, 'jeepney': 2, 'bike': 5, 'tryke': 0, 'others': 2}
+Message:  {'timeuuid_id': 'a5814682-be7d-11f0-b635-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:38:50', 'total': 10, 'car': 3, 'bus': 2, 'truck': 0, 'jeepney': 1, 'bike': 2, 'tryke': 1, 'others': 1}
 Preparing message: 10
-Message:  {'timeuuid_id': 'a9b2bac7-be7b-11f0-b581-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:24:39', 'total': 6, 'car': 1, 'bus': 1, 'truck': 2, 'jeepney': 0, 'bike': 0, 'tryke': 1, 'others': 1}
+Message:  {'timeuuid_id': 'a5814683-be7d-11f0-b635-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:38:51', 'total': 5, 'car': 1, 'bus': 0, 'truck': 0, 'jeepney': 2, 'bike': 2, 'tryke': 0, 'others': 0}
 Preparing message: 11
-Message:  {'timeuuid_id': 'aae55a34-be7b-11f0-b582-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:24:40', 'total': 8, 'car': 0, 'bus': 2, 'truck': 1, 'jeepney': 2, 'bike': 1, 'tryke': 2, 'others': 0}
+Message:  {'timeuuid_id': 'a6b3f824-be7d-11f0-b638-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:38:52', 'total': 6, 'car': 0, 'bus': 0, 'truck': 0, 'jeepney': 0, 'bike': 4, 'tryke': 0, 'others': 2}
 Preparing message: 12
-Message:  {'timeuuid_id': 'aae55a35-be7b-11f0-b582-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:24:41', 'total': 11, 'car': 2, 'bus': 0, 'truck': 2, 'jeepney': 1, 'bike': 5, 'tryke': 1, 'others': 0}
+Message:  {'timeuuid_id': 'a6b3f825-be7d-11f0-b638-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:38:53', 'total': 7, 'car': 2, 'bus': 1, 'truck': 0, 'jeepney': 2, 'bike': 0, 'tryke': 0, 'others': 2}
 Preparing message: 13
-Message:  {'timeuuid_id': 'ac180b86-be7b-11f0-b584-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:24:42', 'total': 10, 'car': 4, 'bus': 2, 'truck': 0, 'jeepney': 2, 'bike': 0, 'tryke': 0, 'others': 2}
+Message:  {'timeuuid_id': 'a7e6b9a2-be7d-11f0-b63a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:38:54', 'total': 13, 'car': 2, 'bus': 1, 'truck': 1, 'jeepney': 0, 'bike': 5, 'tryke': 3, 'others': 1}
 Preparing message: 14
-Message:  {'timeuuid_id': 'ac180b87-be7b-11f0-b584-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:24:43', 'total': 14, 'car': 3, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 4, 'tryke': 2, 'others': 2}
+Message:  {'timeuuid_id': 'a7e6b9a3-be7d-11f0-b63a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:38:55', 'total': 10, 'car': 1, 'bus': 1, 'truck': 0, 'jeepney': 1, 'bike': 4, 'tryke': 3, 'others': 0}
 Preparing message: 15
-Message:  {'timeuuid_id': 'ad4a235e-be7b-11f0-b586-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:24:44', 'total': 9, 'car': 4, 'bus': 1, 'truck': 0, 'jeepney': 0, 'bike': 2, 'tryke': 1, 'others': 1}
+Message:  {'timeuuid_id': 'a9195f5a-be7d-11f0-b63b-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:38:56', 'total': 12, 'car': 4, 'bus': 0, 'truck': 0, 'jeepney': 0, 'bike': 4, 'tryke': 2, 'others': 2}
 Preparing message: 16
-Message:  {'timeuuid_id': 'ad4a235f-be7b-11f0-b586-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:24:45', 'total': 15, 'car': 4, 'bus': 2, 'truck': 2, 'jeepney': 2, 'bike': 3, 'tryke': 2, 'others': 0}
+Message:  {'timeuuid_id': 'a9195f5b-be7d-11f0-b63b-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:38:57', 'total': 13, 'car': 2, 'bus': 1, 'truck': 2, 'jeepney': 1, 'bike': 4, 'tryke': 1, 'others': 2}
 Preparing message: 17
-Message:  {'timeuuid_id': 'ae7cefa4-be7b-11f0-b588-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:24:46', 'total': 10, 'car': 2, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 0, 'tryke': 2, 'others': 2}
+Message:  {'timeuuid_id': 'aa4c1688-be7d-11f0-b63d-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:38:58', 'total': 9, 'car': 4, 'bus': 0, 'truck': 1, 'jeepney': 0, 'bike': 3, 'tryke': 0, 'others': 1}
 Preparing message: 18
-Message:  {'timeuuid_id': 'ae7cefa5-be7b-11f0-b588-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:24:47', 'total': 4, 'car': 2, 'bus': 0, 'truck': 0, 'jeepney': 2, 'bike': 0, 'tryke': 0, 'others': 0}
+Message:  {'timeuuid_id': 'aa4c1689-be7d-11f0-b63d-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:38:59', 'total': 11, 'car': 3, 'bus': 2, 'truck': 1, 'jeepney': 2, 'bike': 0, 'tryke': 2, 'others': 1}
 Preparing message: 19
-Message:  {'timeuuid_id': 'afaf8990-be7b-11f0-b58a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:24:48', 'total': 13, 'car': 2, 'bus': 2, 'truck': 0, 'jeepney': 1, 'bike': 5, 'tryke': 2, 'others': 1}
+Message:  {'timeuuid_id': 'ab7ec69a-be7d-11f0-b640-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:00', 'total': 12, 'car': 3, 'bus': 1, 'truck': 0, 'jeepney': 0, 'bike': 5, 'tryke': 1, 'others': 2}
 Preparing message: 20
-Message:  {'timeuuid_id': 'afaf8991-be7b-11f0-b58a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:24:49', 'total': 9, 'car': 4, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 2, 'tryke': 0, 'others': 2}
+Message:  {'timeuuid_id': 'ab7ec69b-be7d-11f0-b640-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:01', 'total': 10, 'car': 3, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 1, 'tryke': 2, 'others': 1}
 Preparing message: 21
-Message:  {'timeuuid_id': 'b0e24c6c-be7b-11f0-b58c-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:24:50', 'total': 8, 'car': 2, 'bus': 0, 'truck': 1, 'jeepney': 1, 'bike': 2, 'tryke': 2, 'others': 0}
+Message:  {'timeuuid_id': 'acb17a3a-be7d-11f0-b642-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:02', 'total': 8, 'car': 2, 'bus': 1, 'truck': 0, 'jeepney': 0, 'bike': 2, 'tryke': 2, 'others': 1}
 Preparing message: 22
-Message:  {'timeuuid_id': 'b0e24c6d-be7b-11f0-b58c-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:24:51', 'total': 7, 'car': 1, 'bus': 0, 'truck': 0, 'jeepney': 0, 'bike': 4, 'tryke': 2, 'others': 0}
+Message:  {'timeuuid_id': 'acb17a3b-be7d-11f0-b642-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:03', 'total': 11, 'car': 1, 'bus': 2, 'truck': 2, 'jeepney': 1, 'bike': 4, 'tryke': 0, 'others': 1}
 Preparing message: 23
-Message:  {'timeuuid_id': 'b214f0ee-be7b-11f0-b58e-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:24:52', 'total': 9, 'car': 2, 'bus': 2, 'truck': 0, 'jeepney': 0, 'bike': 3, 'tryke': 2, 'others': 0}
+Message:  {'timeuuid_id': 'ade42da8-be7d-11f0-b644-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:04', 'total': 6, 'car': 1, 'bus': 2, 'truck': 0, 'jeepney': 1, 'bike': 0, 'tryke': 0, 'others': 2}
 Preparing message: 24
-Message:  {'timeuuid_id': 'b214f0ef-be7b-11f0-b58e-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:24:53', 'total': 7, 'car': 0, 'bus': 1, 'truck': 1, 'jeepney': 0, 'bike': 2, 'tryke': 2, 'others': 1}
+Message:  {'timeuuid_id': 'ade42da9-be7d-11f0-b644-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:05', 'total': 11, 'car': 4, 'bus': 0, 'truck': 0, 'jeepney': 2, 'bike': 0, 'tryke': 3, 'others': 2}
 Preparing message: 25
-Message:  {'timeuuid_id': 'b347a56a-be7b-11f0-b590-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:24:54', 'total': 8, 'car': 0, 'bus': 1, 'truck': 1, 'jeepney': 0, 'bike': 2, 'tryke': 2, 'others': 2}
+Message:  {'timeuuid_id': 'af16e166-be7d-11f0-b646-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:06', 'total': 8, 'car': 4, 'bus': 0, 'truck': 1, 'jeepney': 2, 'bike': 0, 'tryke': 0, 'others': 1}
 Preparing message: 26
-Message:  {'timeuuid_id': 'b347a56b-be7b-11f0-b590-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:24:55', 'total': 6, 'car': 2, 'bus': 0, 'truck': 1, 'jeepney': 0, 'bike': 1, 'tryke': 1, 'others': 1}
+Message:  {'timeuuid_id': 'af16e167-be7d-11f0-b646-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:07', 'total': 11, 'car': 3, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 4, 'tryke': 0, 'others': 1}
 Preparing message: 27
-Message:  {'timeuuid_id': 'b47a5856-be7b-11f0-b591-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:24:56', 'total': 9, 'car': 3, 'bus': 0, 'truck': 1, 'jeepney': 0, 'bike': 4, 'tryke': 1, 'others': 0}
+Message:  {'timeuuid_id': 'b0499696-be7d-11f0-b646-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:08', 'total': 9, 'car': 2, 'bus': 1, 'truck': 1, 'jeepney': 0, 'bike': 4, 'tryke': 1, 'others': 0}
 Preparing message: 28
-Message:  {'timeuuid_id': 'b47a5857-be7b-11f0-b591-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:24:57', 'total': 15, 'car': 3, 'bus': 0, 'truck': 1, 'jeepney': 2, 'bike': 5, 'tryke': 2, 'others': 2}
+Message:  {'timeuuid_id': 'b0499697-be7d-11f0-b646-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:09', 'total': 8, 'car': 3, 'bus': 0, 'truck': 1, 'jeepney': 0, 'bike': 2, 'tryke': 1, 'others': 1}
 Preparing message: 29
-Message:  {'timeuuid_id': 'b5ad0c6e-be7b-11f0-b591-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:24:58', 'total': 13, 'car': 3, 'bus': 2, 'truck': 0, 'jeepney': 2, 'bike': 2, 'tryke': 2, 'others': 2}
+Message:  {'timeuuid_id': 'b17c48f6-be7d-11f0-b647-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:10', 'total': 8, 'car': 0, 'bus': 2, 'truck': 0, 'jeepney': 1, 'bike': 0, 'tryke': 3, 'others': 2}
 Preparing message: 30
-Message:  {'timeuuid_id': 'b5ad0c6f-be7b-11f0-b591-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:24:59', 'total': 12, 'car': 4, 'bus': 0, 'truck': 2, 'jeepney': 2, 'bike': 1, 'tryke': 3, 'others': 0}
+Message:  {'timeuuid_id': 'b17c48f7-be7d-11f0-b647-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:11', 'total': 12, 'car': 3, 'bus': 2, 'truck': 0, 'jeepney': 2, 'bike': 2, 'tryke': 1, 'others': 2}
 Preparing message: 31
-Message:  {'timeuuid_id': 'b6dfbea6-be7b-11f0-b592-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:00', 'total': 11, 'car': 2, 'bus': 2, 'truck': 2, 'jeepney': 0, 'bike': 2, 'tryke': 1, 'others': 2}
+Message:  {'timeuuid_id': 'b2aefc50-be7d-11f0-b648-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:12', 'total': 11, 'car': 3, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 1, 'tryke': 2, 'others': 1}
 Preparing message: 32
-Message:  {'timeuuid_id': 'b6dfbea7-be7b-11f0-b592-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:01', 'total': 10, 'car': 3, 'bus': 2, 'truck': 2, 'jeepney': 0, 'bike': 2, 'tryke': 0, 'others': 1}
+Message:  {'timeuuid_id': 'b2aefc51-be7d-11f0-b648-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:13', 'total': 5, 'car': 0, 'bus': 0, 'truck': 2, 'jeepney': 0, 'bike': 0, 'tryke': 2, 'others': 1}
 Preparing message: 33
-Message:  {'timeuuid_id': 'b81272b4-be7b-11f0-b593-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:02', 'total': 11, 'car': 3, 'bus': 1, 'truck': 2, 'jeepney': 0, 'bike': 3, 'tryke': 0, 'others': 2}
+Message:  {'timeuuid_id': 'b3e1562c-be7d-11f0-b648-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:14', 'total': 11, 'car': 0, 'bus': 1, 'truck': 0, 'jeepney': 1, 'bike': 5, 'tryke': 2, 'others': 2}
 Preparing message: 34
-Message:  {'timeuuid_id': 'b81272b5-be7b-11f0-b593-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:03', 'total': 13, 'car': 2, 'bus': 2, 'truck': 2, 'jeepney': 0, 'bike': 3, 'tryke': 3, 'others': 1}
+Message:  {'timeuuid_id': 'b3e1562d-be7d-11f0-b648-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:15', 'total': 8, 'car': 3, 'bus': 0, 'truck': 2, 'jeepney': 0, 'bike': 1, 'tryke': 0, 'others': 2}
 Preparing message: 35
-Message:  {'timeuuid_id': 'b945279e-be7b-11f0-b593-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:04', 'total': 13, 'car': 4, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 5, 'tryke': 3, 'others': 0}
+Message:  {'timeuuid_id': 'b51415fc-be7d-11f0-b649-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:16', 'total': 8, 'car': 0, 'bus': 1, 'truck': 0, 'jeepney': 0, 'bike': 4, 'tryke': 3, 'others': 0}
 Preparing message: 36
-Message:  {'timeuuid_id': 'b945279f-be7b-11f0-b593-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:05', 'total': 11, 'car': 3, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 2, 'tryke': 2, 'others': 0}
+Message:  {'timeuuid_id': 'b51415fd-be7d-11f0-b649-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:17', 'total': 4, 'car': 0, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 0, 'tryke': 0, 'others': 0}
 Preparing message: 37
-Message:  {'timeuuid_id': 'ba77dae4-be7b-11f0-b595-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:06', 'total': 8, 'car': 0, 'bus': 1, 'truck': 0, 'jeepney': 2, 'bike': 3, 'tryke': 0, 'others': 2}
+Message:  {'timeuuid_id': 'b646d798-be7d-11f0-b64b-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:18', 'total': 11, 'car': 3, 'bus': 2, 'truck': 2, 'jeepney': 1, 'bike': 2, 'tryke': 1, 'others': 0}
 Preparing message: 38
-Message:  {'timeuuid_id': 'ba77dae5-be7b-11f0-b595-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:07', 'total': 6, 'car': 1, 'bus': 1, 'truck': 0, 'jeepney': 1, 'bike': 2, 'tryke': 0, 'others': 1}
+Message:  {'timeuuid_id': 'b646d799-be7d-11f0-b64b-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:19', 'total': 10, 'car': 4, 'bus': 0, 'truck': 2, 'jeepney': 0, 'bike': 2, 'tryke': 2, 'others': 0}
 Preparing message: 39
-Message:  {'timeuuid_id': 'bbaa8ef2-be7b-11f0-b595-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:08', 'total': 12, 'car': 2, 'bus': 1, 'truck': 2, 'jeepney': 1, 'bike': 5, 'tryke': 0, 'others': 1}
+Message:  {'timeuuid_id': 'b7797dbe-be7d-11f0-b64b-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:20', 'total': 16, 'car': 2, 'bus': 2, 'truck': 2, 'jeepney': 2, 'bike': 5, 'tryke': 2, 'others': 1}
 Preparing message: 40
-Message:  {'timeuuid_id': 'bbaa8ef3-be7b-11f0-b595-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:09', 'total': 12, 'car': 4, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 2, 'tryke': 0, 'others': 2}
+Message:  {'timeuuid_id': 'b7797dbf-be7d-11f0-b64b-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:21', 'total': 10, 'car': 1, 'bus': 2, 'truck': 2, 'jeepney': 0, 'bike': 2, 'tryke': 2, 'others': 1}
 Preparing message: 41
-Message:  {'timeuuid_id': 'bcdd4288-be7b-11f0-b596-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:10', 'total': 12, 'car': 2, 'bus': 0, 'truck': 0, 'jeepney': 2, 'bike': 5, 'tryke': 1, 'others': 2}
+Message:  {'timeuuid_id': 'b8ac57d8-be7d-11f0-b64b-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:22', 'total': 15, 'car': 4, 'bus': 0, 'truck': 2, 'jeepney': 2, 'bike': 5, 'tryke': 1, 'others': 1}
 Preparing message: 42
-Message:  {'timeuuid_id': 'bcdd4289-be7b-11f0-b596-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:11', 'total': 7, 'car': 3, 'bus': 1, 'truck': 0, 'jeepney': 1, 'bike': 0, 'tryke': 0, 'others': 2}
+Message:  {'timeuuid_id': 'b8ac57d9-be7d-11f0-b64b-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:23', 'total': 6, 'car': 0, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 4, 'tryke': 1, 'others': 0}
 Preparing message: 43
-Message:  {'timeuuid_id': 'be0ff560-be7b-11f0-b598-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:12', 'total': 15, 'car': 4, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 5, 'tryke': 1, 'others': 1}
+Message:  {'timeuuid_id': 'b9df0b28-be7d-11f0-b64e-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:24', 'total': 16, 'car': 2, 'bus': 2, 'truck': 2, 'jeepney': 2, 'bike': 4, 'tryke': 3, 'others': 1}
 Preparing message: 44
-Message:  {'timeuuid_id': 'be0ff561-be7b-11f0-b598-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:13', 'total': 10, 'car': 3, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 4, 'tryke': 2, 'others': 0}
+Message:  {'timeuuid_id': 'b9df0b29-be7d-11f0-b64e-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:25', 'total': 15, 'car': 2, 'bus': 1, 'truck': 2, 'jeepney': 2, 'bike': 4, 'tryke': 2, 'others': 2}
 Preparing message: 45
-Message:  {'timeuuid_id': 'bf42a9d2-be7b-11f0-b599-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:14', 'total': 16, 'car': 2, 'bus': 2, 'truck': 1, 'jeepney': 2, 'bike': 5, 'tryke': 3, 'others': 1}
+Message:  {'timeuuid_id': 'bb11bed2-be7d-11f0-b650-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:26', 'total': 10, 'car': 2, 'bus': 0, 'truck': 1, 'jeepney': 1, 'bike': 3, 'tryke': 2, 'others': 1}
 Preparing message: 46
-Message:  {'timeuuid_id': 'bf42a9d3-be7b-11f0-b599-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:15', 'total': 14, 'car': 4, 'bus': 1, 'truck': 1, 'jeepney': 0, 'bike': 5, 'tryke': 3, 'others': 0}
+Message:  {'timeuuid_id': 'bb11bed3-be7d-11f0-b650-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:27', 'total': 14, 'car': 4, 'bus': 1, 'truck': 1, 'jeepney': 2, 'bike': 3, 'tryke': 3, 'others': 0}
 Preparing message: 47
-Message:  {'timeuuid_id': 'c0755cdc-be7b-11f0-b59c-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:16', 'total': 6, 'car': 0, 'bus': 1, 'truck': 1, 'jeepney': 2, 'bike': 0, 'tryke': 1, 'others': 1}
+Message:  {'timeuuid_id': 'bc447402-be7d-11f0-b650-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:28', 'total': 8, 'car': 2, 'bus': 2, 'truck': 2, 'jeepney': 0, 'bike': 0, 'tryke': 1, 'others': 1}
 Preparing message: 48
-Message:  {'timeuuid_id': 'c0755cdd-be7b-11f0-b59c-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:17', 'total': 9, 'car': 0, 'bus': 1, 'truck': 1, 'jeepney': 0, 'bike': 3, 'tryke': 3, 'others': 1}
+Message:  {'timeuuid_id': 'bc447403-be7d-11f0-b650-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:29', 'total': 13, 'car': 4, 'bus': 1, 'truck': 0, 'jeepney': 0, 'bike': 5, 'tryke': 3, 'others': 0}
 Preparing message: 49
-Message:  {'timeuuid_id': 'c1a8113a-be7b-11f0-b59e-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:18', 'total': 9, 'car': 1, 'bus': 1, 'truck': 1, 'jeepney': 2, 'bike': 2, 'tryke': 1, 'others': 1}
+Message:  {'timeuuid_id': 'bd7726a8-be7d-11f0-b650-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:30', 'total': 7, 'car': 3, 'bus': 0, 'truck': 1, 'jeepney': 0, 'bike': 0, 'tryke': 2, 'others': 1}
 Preparing message: 50
-Message:  {'timeuuid_id': 'c1a8113b-be7b-11f0-b59e-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:19', 'total': 17, 'car': 4, 'bus': 2, 'truck': 2, 'jeepney': 1, 'bike': 4, 'tryke': 2, 'others': 2}
+Message:  {'timeuuid_id': 'bd7726a9-be7d-11f0-b650-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:31', 'total': 10, 'car': 4, 'bus': 0, 'truck': 2, 'jeepney': 0, 'bike': 0, 'tryke': 3, 'others': 1}
 Preparing message: 51
-Message:  {'timeuuid_id': 'c2dac502-be7b-11f0-b5a0-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:20', 'total': 10, 'car': 2, 'bus': 1, 'truck': 1, 'jeepney': 1, 'bike': 2, 'tryke': 1, 'others': 2}
+Message:  {'timeuuid_id': 'bea9db7e-be7d-11f0-b650-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:32', 'total': 6, 'car': 2, 'bus': 2, 'truck': 0, 'jeepney': 0, 'bike': 0, 'tryke': 0, 'others': 2}
 Preparing message: 52
-Message:  {'timeuuid_id': 'c2dac503-be7b-11f0-b5a0-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:21', 'total': 14, 'car': 4, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 4, 'tryke': 2, 'others': 1}
+Message:  {'timeuuid_id': 'bea9db7f-be7d-11f0-b650-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:33', 'total': 14, 'car': 2, 'bus': 2, 'truck': 1, 'jeepney': 2, 'bike': 3, 'tryke': 2, 'others': 2}
 Preparing message: 53
-Message:  {'timeuuid_id': 'c40d7866-be7b-11f0-b5a0-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:22', 'total': 11, 'car': 1, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 5, 'tryke': 0, 'others': 1}
+Message:  {'timeuuid_id': 'bfdc8d02-be7d-11f0-b650-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:34', 'total': 12, 'car': 4, 'bus': 0, 'truck': 2, 'jeepney': 0, 'bike': 2, 'tryke': 2, 'others': 2}
 Preparing message: 54
-Message:  {'timeuuid_id': 'c40d7867-be7b-11f0-b5a0-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:23', 'total': 13, 'car': 0, 'bus': 2, 'truck': 1, 'jeepney': 2, 'bike': 4, 'tryke': 3, 'others': 1}
+Message:  {'timeuuid_id': 'bfdc8d03-be7d-11f0-b650-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:35', 'total': 13, 'car': 2, 'bus': 1, 'truck': 1, 'jeepney': 2, 'bike': 3, 'tryke': 3, 'others': 1}
 Preparing message: 55
-Message:  {'timeuuid_id': 'c5402b98-be7b-11f0-b5a1-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:24', 'total': 10, 'car': 0, 'bus': 2, 'truck': 1, 'jeepney': 2, 'bike': 2, 'tryke': 1, 'others': 2}
+Message:  {'timeuuid_id': 'c10f425a-be7d-11f0-b650-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:36', 'total': 8, 'car': 1, 'bus': 0, 'truck': 0, 'jeepney': 2, 'bike': 2, 'tryke': 2, 'others': 1}
 Preparing message: 56
-Message:  {'timeuuid_id': 'c5402b99-be7b-11f0-b5a1-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:25', 'total': 1, 'car': 0, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 0, 'tryke': 0, 'others': 0}
+Message:  {'timeuuid_id': 'c10f425b-be7d-11f0-b650-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:37', 'total': 5, 'car': 0, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 2, 'tryke': 2, 'others': 0}
 Preparing message: 57
-Message:  {'timeuuid_id': 'c672dfb0-be7b-11f0-b5a3-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:26', 'total': 11, 'car': 1, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 4, 'tryke': 2, 'others': 0}
+Message:  {'timeuuid_id': 'c241f60e-be7d-11f0-b650-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:38', 'total': 8, 'car': 2, 'bus': 0, 'truck': 0, 'jeepney': 2, 'bike': 2, 'tryke': 0, 'others': 2}
 Preparing message: 58
-Message:  {'timeuuid_id': 'c672dfb1-be7b-11f0-b5a3-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:27', 'total': 8, 'car': 0, 'bus': 2, 'truck': 1, 'jeepney': 2, 'bike': 0, 'tryke': 3, 'others': 0}
+Message:  {'timeuuid_id': 'c241f60f-be7d-11f0-b650-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:39', 'total': 11, 'car': 0, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 4, 'tryke': 2, 'others': 2}
 Preparing message: 59
-Message:  {'timeuuid_id': 'c7a59404-be7b-11f0-b5a6-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:28', 'total': 13, 'car': 3, 'bus': 0, 'truck': 1, 'jeepney': 2, 'bike': 4, 'tryke': 2, 'others': 1}
+Message:  {'timeuuid_id': 'c374a742-be7d-11f0-b651-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:40', 'total': 10, 'car': 1, 'bus': 0, 'truck': 2, 'jeepney': 2, 'bike': 4, 'tryke': 0, 'others': 1}
 Preparing message: 60
-Message:  {'timeuuid_id': 'c7a59405-be7b-11f0-b5a6-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:29', 'total': 8, 'car': 3, 'bus': 2, 'truck': 0, 'jeepney': 1, 'bike': 2, 'tryke': 0, 'others': 0}
+Message:  {'timeuuid_id': 'c374a743-be7d-11f0-b651-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:41', 'total': 5, 'car': 0, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 1, 'tryke': 0, 'others': 0}
 Preparing message: 61
-Message:  {'timeuuid_id': 'c8d85258-be7b-11f0-b5a7-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:30', 'total': 11, 'car': 4, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 2, 'tryke': 1, 'others': 0}
+Message:  {'timeuuid_id': 'c4a75b78-be7d-11f0-b652-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:42', 'total': 9, 'car': 4, 'bus': 2, 'truck': 0, 'jeepney': 0, 'bike': 1, 'tryke': 1, 'others': 1}
 Preparing message: 62
-Message:  {'timeuuid_id': 'c8d85259-be7b-11f0-b5a7-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:31', 'total': 6, 'car': 2, 'bus': 1, 'truck': 1, 'jeepney': 0, 'bike': 1, 'tryke': 0, 'others': 1}
+Message:  {'timeuuid_id': 'c4a75b79-be7d-11f0-b652-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:43', 'total': 8, 'car': 1, 'bus': 1, 'truck': 0, 'jeepney': 2, 'bike': 2, 'tryke': 1, 'others': 1}
 Preparing message: 63
-Message:  {'timeuuid_id': 'ca0af96e-be7b-11f0-b5a8-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:32', 'total': 10, 'car': 0, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 2, 'tryke': 3, 'others': 2}
+Message:  {'timeuuid_id': 'c5da0e96-be7d-11f0-b653-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:44', 'total': 8, 'car': 2, 'bus': 1, 'truck': 0, 'jeepney': 2, 'bike': 0, 'tryke': 1, 'others': 2}
 Preparing message: 64
-Message:  {'timeuuid_id': 'ca0af96f-be7b-11f0-b5a8-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:33', 'total': 15, 'car': 4, 'bus': 0, 'truck': 1, 'jeepney': 1, 'bike': 5, 'tryke': 2, 'others': 2}
+Message:  {'timeuuid_id': 'c5da0e97-be7d-11f0-b653-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:45', 'total': 13, 'car': 1, 'bus': 2, 'truck': 0, 'jeepney': 2, 'bike': 5, 'tryke': 2, 'others': 1}
 Preparing message: 65
-Message:  {'timeuuid_id': 'cb3dace6-be7b-11f0-b5a9-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:34', 'total': 7, 'car': 0, 'bus': 1, 'truck': 2, 'jeepney': 2, 'bike': 1, 'tryke': 1, 'others': 0}
+Message:  {'timeuuid_id': 'c70cc2ae-be7d-11f0-b654-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:46', 'total': 12, 'car': 1, 'bus': 2, 'truck': 2, 'jeepney': 2, 'bike': 1, 'tryke': 2, 'others': 2}
 Preparing message: 66
-Message:  {'timeuuid_id': 'cb3dace7-be7b-11f0-b5a9-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:35', 'total': 7, 'car': 1, 'bus': 0, 'truck': 2, 'jeepney': 1, 'bike': 1, 'tryke': 2, 'others': 0}
+Message:  {'timeuuid_id': 'c70cc2af-be7d-11f0-b654-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:47', 'total': 4, 'car': 1, 'bus': 1, 'truck': 1, 'jeepney': 0, 'bike': 1, 'tryke': 0, 'others': 0}
 Preparing message: 67
-Message:  {'timeuuid_id': 'cc705fdc-be7b-11f0-b5aa-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:36', 'total': 5, 'car': 2, 'bus': 0, 'truck': 0, 'jeepney': 2, 'bike': 0, 'tryke': 0, 'others': 1}
+Message:  {'timeuuid_id': 'c83f7694-be7d-11f0-b655-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:48', 'total': 11, 'car': 1, 'bus': 1, 'truck': 1, 'jeepney': 1, 'bike': 4, 'tryke': 2, 'others': 1}
 Preparing message: 68
-Message:  {'timeuuid_id': 'cc705fdd-be7b-11f0-b5aa-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:37', 'total': 7, 'car': 3, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 1, 'tryke': 1, 'others': 1}
+Message:  {'timeuuid_id': 'c83f7695-be7d-11f0-b655-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:49', 'total': 5, 'car': 0, 'bus': 0, 'truck': 1, 'jeepney': 1, 'bike': 3, 'tryke': 0, 'others': 0}
 Preparing message: 69
-Message:  {'timeuuid_id': 'cda3139a-be7b-11f0-b5ac-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:38', 'total': 14, 'car': 3, 'bus': 1, 'truck': 1, 'jeepney': 1, 'bike': 4, 'tryke': 2, 'others': 2}
+Message:  {'timeuuid_id': 'c9722a34-be7d-11f0-b656-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:50', 'total': 9, 'car': 2, 'bus': 1, 'truck': 1, 'jeepney': 2, 'bike': 1, 'tryke': 1, 'others': 1}
 Preparing message: 70
-Message:  {'timeuuid_id': 'cda3139b-be7b-11f0-b5ac-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:39', 'total': 10, 'car': 3, 'bus': 0, 'truck': 1, 'jeepney': 2, 'bike': 1, 'tryke': 3, 'others': 0}
+Message:  {'timeuuid_id': 'c9722a35-be7d-11f0-b656-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:51', 'total': 14, 'car': 2, 'bus': 1, 'truck': 1, 'jeepney': 2, 'bike': 5, 'tryke': 2, 'others': 1}
 Preparing message: 71
-Message:  {'timeuuid_id': 'ced5c780-be7b-11f0-b5ae-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:40', 'total': 7, 'car': 0, 'bus': 0, 'truck': 2, 'jeepney': 1, 'bike': 3, 'tryke': 1, 'others': 0}
+Message:  {'timeuuid_id': 'caa4de74-be7d-11f0-b657-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:52', 'total': 13, 'car': 3, 'bus': 2, 'truck': 0, 'jeepney': 0, 'bike': 5, 'tryke': 3, 'others': 0}
 Preparing message: 72
-Message:  {'timeuuid_id': 'ced5c781-be7b-11f0-b5ae-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:41', 'total': 8, 'car': 0, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 3, 'tryke': 0, 'others': 2}
+Message:  {'timeuuid_id': 'caa4de75-be7d-11f0-b657-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:53', 'total': 10, 'car': 3, 'bus': 0, 'truck': 1, 'jeepney': 1, 'bike': 2, 'tryke': 3, 'others': 0}
 Preparing message: 73
-Message:  {'timeuuid_id': 'd0087c74-be7b-11f0-b5ae-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:42', 'total': 13, 'car': 3, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 5, 'tryke': 1, 'others': 0}
+Message:  {'timeuuid_id': 'cbd791a6-be7d-11f0-b659-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:54', 'total': 8, 'car': 0, 'bus': 1, 'truck': 2, 'jeepney': 0, 'bike': 2, 'tryke': 1, 'others': 2}
 Preparing message: 74
-Message:  {'timeuuid_id': 'd0087c75-be7b-11f0-b5ae-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:43', 'total': 12, 'car': 0, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 5, 'tryke': 2, 'others': 2}
+Message:  {'timeuuid_id': 'cbd791a7-be7d-11f0-b659-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:55', 'total': 11, 'car': 1, 'bus': 1, 'truck': 1, 'jeepney': 1, 'bike': 2, 'tryke': 3, 'others': 2}
 Preparing message: 75
-Message:  {'timeuuid_id': 'd13b2e48-be7b-11f0-b5ae-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:44', 'total': 12, 'car': 3, 'bus': 1, 'truck': 1, 'jeepney': 0, 'bike': 3, 'tryke': 2, 'others': 2}
+Message:  {'timeuuid_id': 'cd0a460e-be7d-11f0-b65b-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:56', 'total': 11, 'car': 4, 'bus': 1, 'truck': 2, 'jeepney': 1, 'bike': 0, 'tryke': 2, 'others': 1}
 Preparing message: 76
-Message:  {'timeuuid_id': 'd13b2e49-be7b-11f0-b5ae-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:45', 'total': 11, 'car': 3, 'bus': 1, 'truck': 1, 'jeepney': 1, 'bike': 2, 'tryke': 1, 'others': 2}
+Message:  {'timeuuid_id': 'cd0a460f-be7d-11f0-b65b-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:57', 'total': 12, 'car': 3, 'bus': 2, 'truck': 0, 'jeepney': 0, 'bike': 5, 'tryke': 2, 'others': 0}
 Preparing message: 77
-Message:  {'timeuuid_id': 'd26de1fc-be7b-11f0-b5af-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:46', 'total': 12, 'car': 3, 'bus': 0, 'truck': 0, 'jeepney': 2, 'bike': 5, 'tryke': 0, 'others': 2}
+Message:  {'timeuuid_id': 'ce3cf8b4-be7d-11f0-b65d-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:58', 'total': 7, 'car': 2, 'bus': 2, 'truck': 0, 'jeepney': 0, 'bike': 3, 'tryke': 0, 'others': 0}
 Preparing message: 78
-Message:  {'timeuuid_id': 'd26de1fd-be7b-11f0-b5af-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:47', 'total': 8, 'car': 0, 'bus': 2, 'truck': 0, 'jeepney': 2, 'bike': 3, 'tryke': 1, 'others': 0}
+Message:  {'timeuuid_id': 'ce3cf8b5-be7d-11f0-b65d-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:39:59', 'total': 14, 'car': 4, 'bus': 0, 'truck': 2, 'jeepney': 0, 'bike': 5, 'tryke': 2, 'others': 1}
 Preparing message: 79
-Message:  {'timeuuid_id': 'd39fee08-be7b-11f0-b5b1-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:48', 'total': 9, 'car': 0, 'bus': 0, 'truck': 0, 'jeepney': 2, 'bike': 3, 'tryke': 2, 'others': 2}
+Message:  {'timeuuid_id': 'cf6fac54-be7d-11f0-b65e-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:00', 'total': 9, 'car': 2, 'bus': 1, 'truck': 2, 'jeepney': 0, 'bike': 2, 'tryke': 1, 'others': 1}
 Preparing message: 80
-Message:  {'timeuuid_id': 'd39fee09-be7b-11f0-b5b1-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:49', 'total': 8, 'car': 2, 'bus': 1, 'truck': 0, 'jeepney': 2, 'bike': 0, 'tryke': 3, 'others': 0}
+Message:  {'timeuuid_id': 'cf6fac55-be7d-11f0-b65e-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:01', 'total': 9, 'car': 0, 'bus': 2, 'truck': 0, 'jeepney': 1, 'bike': 4, 'tryke': 0, 'others': 2}
 Preparing message: 81
-Message:  {'timeuuid_id': 'd4d2ae50-be7b-11f0-b5b1-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:50', 'total': 7, 'car': 0, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 3, 'tryke': 0, 'others': 0}
+Message:  {'timeuuid_id': 'd0a25fea-be7d-11f0-b65f-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:02', 'total': 10, 'car': 0, 'bus': 2, 'truck': 1, 'jeepney': 2, 'bike': 3, 'tryke': 2, 'others': 0}
 Preparing message: 82
-Message:  {'timeuuid_id': 'd4d2ae51-be7b-11f0-b5b1-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:51', 'total': 6, 'car': 0, 'bus': 1, 'truck': 1, 'jeepney': 1, 'bike': 0, 'tryke': 3, 'others': 0}
+Message:  {'timeuuid_id': 'd0a25feb-be7d-11f0-b65f-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:03', 'total': 11, 'car': 3, 'bus': 1, 'truck': 0, 'jeepney': 1, 'bike': 3, 'tryke': 3, 'others': 0}
 Preparing message: 83
-Message:  {'timeuuid_id': 'd60562ae-be7b-11f0-b5b2-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:52', 'total': 15, 'car': 3, 'bus': 2, 'truck': 2, 'jeepney': 1, 'bike': 5, 'tryke': 1, 'others': 1}
+Message:  {'timeuuid_id': 'd1d513d0-be7d-11f0-b65f-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:04', 'total': 8, 'car': 2, 'bus': 2, 'truck': 0, 'jeepney': 0, 'bike': 2, 'tryke': 1, 'others': 1}
 Preparing message: 84
-Message:  {'timeuuid_id': 'd60562af-be7b-11f0-b5b2-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:53', 'total': 6, 'car': 1, 'bus': 1, 'truck': 1, 'jeepney': 0, 'bike': 2, 'tryke': 0, 'others': 1}
+Message:  {'timeuuid_id': 'd1d513d1-be7d-11f0-b65f-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:05', 'total': 10, 'car': 1, 'bus': 2, 'truck': 0, 'jeepney': 0, 'bike': 4, 'tryke': 2, 'others': 1}
 Preparing message: 85
-Message:  {'timeuuid_id': 'd73816da-be7b-11f0-b5b3-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:54', 'total': 15, 'car': 4, 'bus': 2, 'truck': 1, 'jeepney': 2, 'bike': 2, 'tryke': 3, 'others': 1}
+Message:  {'timeuuid_id': 'd307c75c-be7d-11f0-b660-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:06', 'total': 5, 'car': 2, 'bus': 0, 'truck': 0, 'jeepney': 2, 'bike': 0, 'tryke': 0, 'others': 1}
 Preparing message: 86
-Message:  {'timeuuid_id': 'd73816db-be7b-11f0-b5b3-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:55', 'total': 13, 'car': 4, 'bus': 1, 'truck': 2, 'jeepney': 1, 'bike': 2, 'tryke': 3, 'others': 0}
+Message:  {'timeuuid_id': 'd307c75d-be7d-11f0-b660-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:07', 'total': 11, 'car': 0, 'bus': 1, 'truck': 1, 'jeepney': 0, 'bike': 5, 'tryke': 2, 'others': 2}
 Preparing message: 87
-Message:  {'timeuuid_id': 'd86ac91c-be7b-11f0-b5b4-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:56', 'total': 11, 'car': 2, 'bus': 1, 'truck': 1, 'jeepney': 0, 'bike': 5, 'tryke': 1, 'others': 1}
+Message:  {'timeuuid_id': 'd43a7ac0-be7d-11f0-b661-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:08', 'total': 13, 'car': 4, 'bus': 0, 'truck': 2, 'jeepney': 0, 'bike': 3, 'tryke': 3, 'others': 1}
 Preparing message: 88
-Message:  {'timeuuid_id': 'd86ac91d-be7b-11f0-b5b4-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:57', 'total': 9, 'car': 1, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 4, 'tryke': 1, 'others': 2}
+Message:  {'timeuuid_id': 'd43a7ac1-be7d-11f0-b661-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:09', 'total': 8, 'car': 2, 'bus': 0, 'truck': 0, 'jeepney': 0, 'bike': 4, 'tryke': 0, 'others': 2}
 Preparing message: 89
-Message:  {'timeuuid_id': 'd99d7d48-be7b-11f0-b5b5-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:58', 'total': 11, 'car': 1, 'bus': 0, 'truck': 2, 'jeepney': 2, 'bike': 2, 'tryke': 2, 'others': 2}
+Message:  {'timeuuid_id': 'd56d2eec-be7d-11f0-b662-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:10', 'total': 12, 'car': 4, 'bus': 1, 'truck': 1, 'jeepney': 2, 'bike': 3, 'tryke': 1, 'others': 0}
 Preparing message: 90
-Message:  {'timeuuid_id': 'd99d7d49-be7b-11f0-b5b5-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:25:59', 'total': 12, 'car': 3, 'bus': 2, 'truck': 0, 'jeepney': 0, 'bike': 5, 'tryke': 2, 'others': 0}
+Message:  {'timeuuid_id': 'd56d2eed-be7d-11f0-b662-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:11', 'total': 8, 'car': 0, 'bus': 1, 'truck': 1, 'jeepney': 0, 'bike': 1, 'tryke': 3, 'others': 2}
 Preparing message: 91
-Message:  {'timeuuid_id': 'dad03098-be7b-11f0-b5b6-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:00', 'total': 10, 'car': 2, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 3, 'tryke': 2, 'others': 0}
+Message:  {'timeuuid_id': 'd69fe228-be7d-11f0-b664-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:12', 'total': 13, 'car': 3, 'bus': 0, 'truck': 1, 'jeepney': 2, 'bike': 4, 'tryke': 2, 'others': 1}
 Preparing message: 92
-Message:  {'timeuuid_id': 'dad03099-be7b-11f0-b5b6-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:01', 'total': 6, 'car': 0, 'bus': 2, 'truck': 2, 'jeepney': 0, 'bike': 0, 'tryke': 1, 'others': 1}
+Message:  {'timeuuid_id': 'd69fe229-be7d-11f0-b664-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:13', 'total': 7, 'car': 0, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 1, 'tryke': 3, 'others': 0}
 Preparing message: 93
-Message:  {'timeuuid_id': 'dc01ab9a-be7b-11f0-b5b6-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:02', 'total': 6, 'car': 0, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 3, 'tryke': 0, 'others': 2}
+Message:  {'timeuuid_id': 'd7d295fa-be7d-11f0-b665-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:14', 'total': 10, 'car': 2, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 1, 'tryke': 3, 'others': 1}
 Preparing message: 94
-Message:  {'timeuuid_id': 'dc01ab9b-be7b-11f0-b5b6-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:03', 'total': 14, 'car': 2, 'bus': 2, 'truck': 2, 'jeepney': 2, 'bike': 2, 'tryke': 2, 'others': 2}
+Message:  {'timeuuid_id': 'd7d295fb-be7d-11f0-b665-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:15', 'total': 7, 'car': 1, 'bus': 1, 'truck': 1, 'jeepney': 2, 'bike': 1, 'tryke': 0, 'others': 1}
 Preparing message: 95
-Message:  {'timeuuid_id': 'dd3326a6-be7b-11f0-b5b7-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:04', 'total': 4, 'car': 0, 'bus': 0, 'truck': 1, 'jeepney': 0, 'bike': 1, 'tryke': 2, 'others': 0}
+Message:  {'timeuuid_id': 'd905499a-be7d-11f0-b666-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:16', 'total': 9, 'car': 1, 'bus': 0, 'truck': 1, 'jeepney': 1, 'bike': 5, 'tryke': 1, 'others': 0}
 Preparing message: 96
-Message:  {'timeuuid_id': 'dd3326a7-be7b-11f0-b5b7-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:05', 'total': 16, 'car': 4, 'bus': 2, 'truck': 2, 'jeepney': 0, 'bike': 3, 'tryke': 3, 'others': 2}
+Message:  {'timeuuid_id': 'd905499b-be7d-11f0-b666-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:17', 'total': 6, 'car': 2, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 0, 'tryke': 1, 'others': 2}
 Preparing message: 97
-Message:  {'timeuuid_id': 'de64a14e-be7b-11f0-b5ba-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:06', 'total': 11, 'car': 4, 'bus': 2, 'truck': 2, 'jeepney': 1, 'bike': 0, 'tryke': 2, 'others': 0}
+Message:  {'timeuuid_id': 'da37fdf8-be7d-11f0-b667-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:18', 'total': 15, 'car': 4, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 5, 'tryke': 3, 'others': 2}
 Preparing message: 98
-Message:  {'timeuuid_id': 'de64a14f-be7b-11f0-b5ba-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:07', 'total': 6, 'car': 0, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 3, 'tryke': 2, 'others': 0}
+Message:  {'timeuuid_id': 'da37fdf9-be7d-11f0-b667-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:19', 'total': 4, 'car': 0, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 0, 'tryke': 2, 'others': 1}
 Preparing message: 99
-Message:  {'timeuuid_id': 'df9622fe-be7b-11f0-b5bb-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:08', 'total': 11, 'car': 1, 'bus': 2, 'truck': 0, 'jeepney': 0, 'bike': 5, 'tryke': 3, 'others': 0}
+Message:  {'timeuuid_id': 'db6ab170-be7d-11f0-b668-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:20', 'total': 4, 'car': 3, 'bus': 0, 'truck': 0, 'jeepney': 0, 'bike': 1, 'tryke': 0, 'others': 0}
 Preparing message: 100
-Message:  {'timeuuid_id': 'df9622ff-be7b-11f0-b5bb-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:09', 'total': 5, 'car': 1, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 1, 'tryke': 0, 'others': 2}
+Message:  {'timeuuid_id': 'db6ab171-be7d-11f0-b668-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:21', 'total': 3, 'car': 2, 'bus': 0, 'truck': 1, 'jeepney': 0, 'bike': 0, 'tryke': 0, 'others': 0}
 Preparing message: 101
-Message:  {'timeuuid_id': 'e0c798ec-be7b-11f0-b5c0-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:10', 'total': 10, 'car': 2, 'bus': 2, 'truck': 2, 'jeepney': 1, 'bike': 1, 'tryke': 2, 'others': 0}
+Message:  {'timeuuid_id': 'dc9d64c0-be7d-11f0-b669-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:22', 'total': 14, 'car': 4, 'bus': 1, 'truck': 0, 'jeepney': 2, 'bike': 5, 'tryke': 2, 'others': 0}
 Preparing message: 102
-Message:  {'timeuuid_id': 'e0c798ed-be7b-11f0-b5c0-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:11', 'total': 12, 'car': 2, 'bus': 0, 'truck': 1, 'jeepney': 2, 'bike': 5, 'tryke': 2, 'others': 0}
+Message:  {'timeuuid_id': 'dd36c00c-be7d-11f0-b669-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:24', 'total': 15, 'car': 3, 'bus': 1, 'truck': 1, 'jeepney': 2, 'bike': 4, 'tryke': 2, 'others': 2}
 Preparing message: 103
-Message:  {'timeuuid_id': 'e1f9131c-be7b-11f0-b5c0-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:12', 'total': 9, 'car': 3, 'bus': 1, 'truck': 1, 'jeepney': 0, 'bike': 2, 'tryke': 2, 'others': 0}
+Message:  {'timeuuid_id': 'dd36c00d-be7d-11f0-b669-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:25', 'total': 9, 'car': 1, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 2, 'tryke': 2, 'others': 0}
 Preparing message: 104
-Message:  {'timeuuid_id': 'e1f9131d-be7b-11f0-b5c0-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:13', 'total': 12, 'car': 1, 'bus': 1, 'truck': 2, 'jeepney': 1, 'bike': 3, 'tryke': 3, 'others': 1}
+Message:  {'timeuuid_id': 'de6972a8-be7d-11f0-b66b-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:26', 'total': 10, 'car': 3, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 1, 'tryke': 3, 'others': 0}
 Preparing message: 105
-Message:  {'timeuuid_id': 'e32a8ec8-be7b-11f0-b5c1-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:14', 'total': 10, 'car': 3, 'bus': 2, 'truck': 0, 'jeepney': 2, 'bike': 2, 'tryke': 1, 'others': 0}
+Message:  {'timeuuid_id': 'de6972a9-be7d-11f0-b66b-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:27', 'total': 8, 'car': 3, 'bus': 0, 'truck': 1, 'jeepney': 1, 'bike': 1, 'tryke': 0, 'others': 2}
 Preparing message: 106
-Message:  {'timeuuid_id': 'e32a8ec9-be7b-11f0-b5c1-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:15', 'total': 10, 'car': 2, 'bus': 2, 'truck': 2, 'jeepney': 0, 'bike': 2, 'tryke': 1, 'others': 1}
+Message:  {'timeuuid_id': 'df9bde86-be7d-11f0-b66c-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:28', 'total': 9, 'car': 0, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 5, 'tryke': 0, 'others': 0}
 Preparing message: 107
-Message:  {'timeuuid_id': 'e45c09ac-be7b-11f0-b5c4-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:16', 'total': 12, 'car': 4, 'bus': 1, 'truck': 0, 'jeepney': 2, 'bike': 2, 'tryke': 3, 'others': 0}
+Message:  {'timeuuid_id': 'df9bde87-be7d-11f0-b66c-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:29', 'total': 10, 'car': 0, 'bus': 2, 'truck': 1, 'jeepney': 2, 'bike': 1, 'tryke': 2, 'others': 2}
 Preparing message: 108
-Message:  {'timeuuid_id': 'e45c09ad-be7b-11f0-b5c4-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:17', 'total': 16, 'car': 2, 'bus': 0, 'truck': 2, 'jeepney': 2, 'bike': 5, 'tryke': 3, 'others': 2}
+Message:  {'timeuuid_id': 'e0ce8baa-be7d-11f0-b66d-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:30', 'total': 8, 'car': 2, 'bus': 1, 'truck': 1, 'jeepney': 1, 'bike': 1, 'tryke': 2, 'others': 0}
 Preparing message: 109
-Message:  {'timeuuid_id': 'e58d84d6-be7b-11f0-b5c6-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:18', 'total': 7, 'car': 1, 'bus': 1, 'truck': 1, 'jeepney': 1, 'bike': 2, 'tryke': 0, 'others': 1}
+Message:  {'timeuuid_id': 'e0ce8bab-be7d-11f0-b66d-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:31', 'total': 10, 'car': 1, 'bus': 1, 'truck': 2, 'jeepney': 0, 'bike': 2, 'tryke': 2, 'others': 2}
 Preparing message: 110
-Message:  {'timeuuid_id': 'e6264234-be7b-11f0-b5c6-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:20', 'total': 10, 'car': 2, 'bus': 1, 'truck': 1, 'jeepney': 1, 'bike': 2, 'tryke': 3, 'others': 0}
+Message:  {'timeuuid_id': 'e2013f2c-be7d-11f0-b66e-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:32', 'total': 9, 'car': 2, 'bus': 1, 'truck': 1, 'jeepney': 0, 'bike': 1, 'tryke': 2, 'others': 2}
 Preparing message: 111
-Message:  {'timeuuid_id': 'e6264235-be7b-11f0-b5c6-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:21', 'total': 10, 'car': 2, 'bus': 0, 'truck': 1, 'jeepney': 0, 'bike': 4, 'tryke': 2, 'others': 1}
+Message:  {'timeuuid_id': 'e2013f2d-be7d-11f0-b66e-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:33', 'total': 8, 'car': 4, 'bus': 0, 'truck': 2, 'jeepney': 0, 'bike': 0, 'tryke': 0, 'others': 2}
 Preparing message: 112
-Message:  {'timeuuid_id': 'e758634e-be7b-11f0-b5c6-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:22', 'total': 14, 'car': 2, 'bus': 2, 'truck': 0, 'jeepney': 0, 'bike': 5, 'tryke': 3, 'others': 2}
+Message:  {'timeuuid_id': 'e333f1be-be7d-11f0-b66f-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:34', 'total': 8, 'car': 1, 'bus': 0, 'truck': 2, 'jeepney': 1, 'bike': 0, 'tryke': 2, 'others': 2}
 Preparing message: 113
-Message:  {'timeuuid_id': 'e758634f-be7b-11f0-b5c6-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:23', 'total': 6, 'car': 1, 'bus': 0, 'truck': 2, 'jeepney': 2, 'bike': 0, 'tryke': 1, 'others': 0}
+Message:  {'timeuuid_id': 'e333f1bf-be7d-11f0-b66f-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:35', 'total': 12, 'car': 3, 'bus': 0, 'truck': 1, 'jeepney': 2, 'bike': 3, 'tryke': 2, 'others': 1}
 Preparing message: 114
-Message:  {'timeuuid_id': 'e88b0d16-be7b-11f0-b5c7-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:24', 'total': 14, 'car': 0, 'bus': 1, 'truck': 2, 'jeepney': 2, 'bike': 5, 'tryke': 2, 'others': 2}
+Message:  {'timeuuid_id': 'e466a612-be7d-11f0-b670-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:36', 'total': 15, 'car': 2, 'bus': 1, 'truck': 2, 'jeepney': 2, 'bike': 5, 'tryke': 2, 'others': 1}
 Preparing message: 115
-Message:  {'timeuuid_id': 'e88b0d17-be7b-11f0-b5c7-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:25', 'total': 10, 'car': 0, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 3, 'tryke': 2, 'others': 2}
+Message:  {'timeuuid_id': 'e466a613-be7d-11f0-b670-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:37', 'total': 11, 'car': 4, 'bus': 1, 'truck': 2, 'jeepney': 2, 'bike': 2, 'tryke': 0, 'others': 0}
 Preparing message: 116
-Message:  {'timeuuid_id': 'e9bdc0c0-be7b-11f0-b5c9-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:26', 'total': 11, 'car': 3, 'bus': 1, 'truck': 0, 'jeepney': 1, 'bike': 5, 'tryke': 1, 'others': 0}
+Message:  {'timeuuid_id': 'e59959b2-be7d-11f0-b671-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:38', 'total': 7, 'car': 0, 'bus': 1, 'truck': 0, 'jeepney': 1, 'bike': 1, 'tryke': 2, 'others': 2}
 Preparing message: 117
-Message:  {'timeuuid_id': 'e9bdc0c1-be7b-11f0-b5c9-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:27', 'total': 10, 'car': 3, 'bus': 2, 'truck': 0, 'jeepney': 1, 'bike': 4, 'tryke': 0, 'others': 0}
+Message:  {'timeuuid_id': 'e59959b3-be7d-11f0-b671-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:39', 'total': 13, 'car': 0, 'bus': 1, 'truck': 2, 'jeepney': 2, 'bike': 5, 'tryke': 1, 'others': 2}
 Preparing message: 118
-Message:  {'timeuuid_id': 'eaf07618-be7b-11f0-b5cc-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:28', 'total': 7, 'car': 1, 'bus': 1, 'truck': 0, 'jeepney': 1, 'bike': 4, 'tryke': 0, 'others': 0}
+Message:  {'timeuuid_id': 'e6cc0d7a-be7d-11f0-b672-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:40', 'total': 10, 'car': 1, 'bus': 0, 'truck': 2, 'jeepney': 2, 'bike': 3, 'tryke': 2, 'others': 0}
 Preparing message: 119
-Message:  {'timeuuid_id': 'eaf07619-be7b-11f0-b5cc-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:29', 'total': 15, 'car': 3, 'bus': 2, 'truck': 2, 'jeepney': 1, 'bike': 5, 'tryke': 2, 'others': 0}
+Message:  {'timeuuid_id': 'e6cc0d7b-be7d-11f0-b672-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:41', 'total': 8, 'car': 2, 'bus': 2, 'truck': 1, 'jeepney': 2, 'bike': 0, 'tryke': 0, 'others': 1}
 Preparing message: 120
-Message:  {'timeuuid_id': 'ec2326c0-be7b-11f0-b5cc-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:30', 'total': 5, 'car': 1, 'bus': 2, 'truck': 0, 'jeepney': 0, 'bike': 2, 'tryke': 0, 'others': 0}
+Message:  {'timeuuid_id': 'e7fec048-be7d-11f0-b673-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:42', 'total': 11, 'car': 0, 'bus': 1, 'truck': 2, 'jeepney': 1, 'bike': 4, 'tryke': 3, 'others': 0}
 Preparing message: 121
-Message:  {'timeuuid_id': 'ec2326c1-be7b-11f0-b5cc-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:31', 'total': 13, 'car': 4, 'bus': 0, 'truck': 1, 'jeepney': 2, 'bike': 2, 'tryke': 3, 'others': 1}
+Message:  {'timeuuid_id': 'e7fec049-be7d-11f0-b673-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:43', 'total': 8, 'car': 2, 'bus': 1, 'truck': 0, 'jeepney': 0, 'bike': 1, 'tryke': 2, 'others': 2}
 Preparing message: 122
-Message:  {'timeuuid_id': 'ed55dc9a-be7b-11f0-b5cc-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:32', 'total': 17, 'car': 4, 'bus': 2, 'truck': 2, 'jeepney': 2, 'bike': 3, 'tryke': 3, 'others': 1}
+Message:  {'timeuuid_id': 'e9317514-be7d-11f0-b674-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:44', 'total': 9, 'car': 0, 'bus': 2, 'truck': 2, 'jeepney': 1, 'bike': 1, 'tryke': 3, 'others': 0}
 Preparing message: 123
-Message:  {'timeuuid_id': 'ed55dc9b-be7b-11f0-b5cc-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:33', 'total': 11, 'car': 2, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 5, 'tryke': 0, 'others': 1}
+Message:  {'timeuuid_id': 'e9317515-be7d-11f0-b674-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:45', 'total': 11, 'car': 1, 'bus': 2, 'truck': 0, 'jeepney': 0, 'bike': 3, 'tryke': 3, 'others': 2}
 Preparing message: 124
-Message:  {'timeuuid_id': 'ee888ef0-be7b-11f0-b5cc-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:34', 'total': 6, 'car': 0, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 0, 'tryke': 0, 'others': 2}
+Message:  {'timeuuid_id': 'ea642b5c-be7d-11f0-b675-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:46', 'total': 16, 'car': 4, 'bus': 1, 'truck': 2, 'jeepney': 2, 'bike': 5, 'tryke': 0, 'others': 2}
 Preparing message: 125
-Message:  {'timeuuid_id': 'ee888ef1-be7b-11f0-b5cc-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:35', 'total': 10, 'car': 2, 'bus': 0, 'truck': 1, 'jeepney': 2, 'bike': 2, 'tryke': 1, 'others': 2}
+Message:  {'timeuuid_id': 'ea642b5d-be7d-11f0-b675-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:47', 'total': 9, 'car': 3, 'bus': 0, 'truck': 1, 'jeepney': 1, 'bike': 0, 'tryke': 2, 'others': 2}
 Preparing message: 126
-Message:  {'timeuuid_id': 'efbb5294-be7b-11f0-b5cc-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:36', 'total': 5, 'car': 0, 'bus': 0, 'truck': 2, 'jeepney': 2, 'bike': 1, 'tryke': 0, 'others': 0}
+Message:  {'timeuuid_id': 'eb96db28-be7d-11f0-b676-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:48', 'total': 11, 'car': 4, 'bus': 1, 'truck': 2, 'jeepney': 1, 'bike': 0, 'tryke': 1, 'others': 2}
 Preparing message: 127
-Message:  {'timeuuid_id': 'efbb5295-be7b-11f0-b5cc-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:37', 'total': 16, 'car': 4, 'bus': 2, 'truck': 2, 'jeepney': 1, 'bike': 3, 'tryke': 2, 'others': 2}
+Message:  {'timeuuid_id': 'eb96db29-be7d-11f0-b676-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:49', 'total': 16, 'car': 4, 'bus': 2, 'truck': 2, 'jeepney': 1, 'bike': 3, 'tryke': 3, 'others': 1}
 Preparing message: 128
-Message:  {'timeuuid_id': 'f0edf5d6-be7b-11f0-b5cc-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:38', 'total': 13, 'car': 3, 'bus': 2, 'truck': 0, 'jeepney': 1, 'bike': 4, 'tryke': 3, 'others': 0}
+Message:  {'timeuuid_id': 'ecc98f86-be7d-11f0-b677-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:50', 'total': 8, 'car': 2, 'bus': 1, 'truck': 1, 'jeepney': 2, 'bike': 0, 'tryke': 0, 'others': 2}
 Preparing message: 129
-Message:  {'timeuuid_id': 'f0edf5d7-be7b-11f0-b5cc-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:39', 'total': 1, 'car': 0, 'bus': 0, 'truck': 0, 'jeepney': 0, 'bike': 0, 'tryke': 1, 'others': 0}
+Message:  {'timeuuid_id': 'ecc98f87-be7d-11f0-b677-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:51', 'total': 13, 'car': 3, 'bus': 2, 'truck': 1, 'jeepney': 2, 'bike': 2, 'tryke': 2, 'others': 1}
 Preparing message: 130
-Message:  {'timeuuid_id': 'f220a9f8-be7b-11f0-b5cc-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:40', 'total': 10, 'car': 1, 'bus': 1, 'truck': 1, 'jeepney': 2, 'bike': 3, 'tryke': 0, 'others': 2}
+Message:  {'timeuuid_id': 'edfc429a-be7d-11f0-b678-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:52', 'total': 10, 'car': 1, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 5, 'tryke': 1, 'others': 0}
 Preparing message: 131
-Message:  {'timeuuid_id': 'f220a9f9-be7b-11f0-b5cc-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:41', 'total': 10, 'car': 1, 'bus': 1, 'truck': 2, 'jeepney': 1, 'bike': 4, 'tryke': 0, 'others': 1}
+Message:  {'timeuuid_id': 'edfc429b-be7d-11f0-b678-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:53', 'total': 14, 'car': 4, 'bus': 2, 'truck': 0, 'jeepney': 0, 'bike': 3, 'tryke': 3, 'others': 2}
 Preparing message: 132
-Message:  {'timeuuid_id': 'f3535c58-be7b-11f0-b5cc-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:42', 'total': 10, 'car': 3, 'bus': 1, 'truck': 1, 'jeepney': 2, 'bike': 1, 'tryke': 1, 'others': 1}
+Message:  {'timeuuid_id': 'ef2ef77a-be7d-11f0-b679-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:54', 'total': 7, 'car': 0, 'bus': 1, 'truck': 1, 'jeepney': 2, 'bike': 1, 'tryke': 0, 'others': 2}
 Preparing message: 133
-Message:  {'timeuuid_id': 'f3535c59-be7b-11f0-b5cc-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:43', 'total': 6, 'car': 0, 'bus': 1, 'truck': 0, 'jeepney': 0, 'bike': 0, 'tryke': 3, 'others': 2}
+Message:  {'timeuuid_id': 'ef2ef77b-be7d-11f0-b679-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:55', 'total': 13, 'car': 1, 'bus': 2, 'truck': 2, 'jeepney': 0, 'bike': 5, 'tryke': 3, 'others': 0}
 Preparing message: 134
-Message:  {'timeuuid_id': 'f486120a-be7b-11f0-b5cc-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:44', 'total': 10, 'car': 1, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 4, 'tryke': 0, 'others': 2}
+Message:  {'timeuuid_id': 'f061aab6-be7d-11f0-b67a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:56', 'total': 6, 'car': 0, 'bus': 2, 'truck': 0, 'jeepney': 0, 'bike': 1, 'tryke': 1, 'others': 2}
 Preparing message: 135
-Message:  {'timeuuid_id': 'f486120b-be7b-11f0-b5cc-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:45', 'total': 7, 'car': 3, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 0, 'tryke': 1, 'others': 2}
+Message:  {'timeuuid_id': 'f061aab7-be7d-11f0-b67a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:57', 'total': 7, 'car': 2, 'bus': 0, 'truck': 0, 'jeepney': 0, 'bike': 3, 'tryke': 1, 'others': 1}
 Preparing message: 136
-Message:  {'timeuuid_id': 'f5b8c460-be7b-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:46', 'total': 4, 'car': 0, 'bus': 2, 'truck': 0, 'jeepney': 1, 'bike': 0, 'tryke': 1, 'others': 0}
+Message:  {'timeuuid_id': 'f1946b1c-be7d-11f0-b67b-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:58', 'total': 12, 'car': 2, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 3, 'tryke': 1, 'others': 2}
 Preparing message: 137
-Message:  {'timeuuid_id': 'f5b8c461-be7b-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:47', 'total': 11, 'car': 2, 'bus': 1, 'truck': 0, 'jeepney': 0, 'bike': 4, 'tryke': 3, 'others': 1}
+Message:  {'timeuuid_id': 'f1946b1d-be7d-11f0-b67b-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:40:59', 'total': 15, 'car': 4, 'bus': 2, 'truck': 0, 'jeepney': 0, 'bike': 5, 'tryke': 2, 'others': 2}
 Preparing message: 138
-Message:  {'timeuuid_id': 'f6eb7a44-be7b-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:48', 'total': 10, 'car': 2, 'bus': 2, 'truck': 0, 'jeepney': 2, 'bike': 0, 'tryke': 2, 'others': 2}
+Message:  {'timeuuid_id': 'f2c711ce-be7d-11f0-b67c-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:00', 'total': 11, 'car': 1, 'bus': 1, 'truck': 2, 'jeepney': 0, 'bike': 5, 'tryke': 2, 'others': 0}
 Preparing message: 139
-Message:  {'timeuuid_id': 'f6eb7a45-be7b-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:49', 'total': 11, 'car': 3, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 0, 'tryke': 3, 'others': 1}
+Message:  {'timeuuid_id': 'f2c711cf-be7d-11f0-b67c-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:01', 'total': 8, 'car': 1, 'bus': 2, 'truck': 2, 'jeepney': 0, 'bike': 1, 'tryke': 2, 'others': 0}
 Preparing message: 140
-Message:  {'timeuuid_id': 'f81e2c4a-be7b-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:50', 'total': 9, 'car': 0, 'bus': 2, 'truck': 0, 'jeepney': 2, 'bike': 3, 'tryke': 0, 'others': 2}
+Message:  {'timeuuid_id': 'f3f9c546-be7d-11f0-b67e-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:02', 'total': 11, 'car': 4, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 4, 'tryke': 1, 'others': 1}
 Preparing message: 141
-Message:  {'timeuuid_id': 'f81e2c4b-be7b-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:51', 'total': 11, 'car': 4, 'bus': 1, 'truck': 2, 'jeepney': 2, 'bike': 0, 'tryke': 0, 'others': 2}
+Message:  {'timeuuid_id': 'f3f9c547-be7d-11f0-b67e-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:03', 'total': 10, 'car': 0, 'bus': 0, 'truck': 2, 'jeepney': 0, 'bike': 4, 'tryke': 3, 'others': 1}
 Preparing message: 142
-Message:  {'timeuuid_id': 'f950e012-be7b-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:52', 'total': 7, 'car': 2, 'bus': 1, 'truck': 1, 'jeepney': 1, 'bike': 1, 'tryke': 0, 'others': 1}
+Message:  {'timeuuid_id': 'f52c7b16-be7d-11f0-b67e-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:04', 'total': 13, 'car': 2, 'bus': 0, 'truck': 1, 'jeepney': 1, 'bike': 5, 'tryke': 3, 'others': 1}
 Preparing message: 143
-Message:  {'timeuuid_id': 'f950e013-be7b-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:53', 'total': 13, 'car': 2, 'bus': 1, 'truck': 1, 'jeepney': 1, 'bike': 4, 'tryke': 3, 'others': 1}
+Message:  {'timeuuid_id': 'f52c7b17-be7d-11f0-b67e-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:05', 'total': 8, 'car': 0, 'bus': 0, 'truck': 0, 'jeepney': 2, 'bike': 5, 'tryke': 0, 'others': 1}
 Preparing message: 144
-Message:  {'timeuuid_id': 'fa83934e-be7b-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:54', 'total': 6, 'car': 0, 'bus': 2, 'truck': 0, 'jeepney': 2, 'bike': 0, 'tryke': 1, 'others': 1}
+Message:  {'timeuuid_id': 'f65f2d30-be7d-11f0-b67f-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:06', 'total': 11, 'car': 3, 'bus': 1, 'truck': 2, 'jeepney': 1, 'bike': 2, 'tryke': 1, 'others': 1}
 Preparing message: 145
-Message:  {'timeuuid_id': 'fa83934f-be7b-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:55', 'total': 5, 'car': 0, 'bus': 2, 'truck': 0, 'jeepney': 0, 'bike': 0, 'tryke': 1, 'others': 2}
+Message:  {'timeuuid_id': 'f65f2d31-be7d-11f0-b67f-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:07', 'total': 12, 'car': 4, 'bus': 0, 'truck': 1, 'jeepney': 0, 'bike': 3, 'tryke': 3, 'others': 1}
 Preparing message: 146
-Message:  {'timeuuid_id': 'fbb64b62-be7b-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:56', 'total': 8, 'car': 3, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 1, 'tryke': 0, 'others': 1}
+Message:  {'timeuuid_id': 'f791e058-be7d-11f0-b681-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:08', 'total': 16, 'car': 3, 'bus': 2, 'truck': 0, 'jeepney': 2, 'bike': 5, 'tryke': 3, 'others': 1}
 Preparing message: 147
-Message:  {'timeuuid_id': 'fbb64b63-be7b-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:57', 'total': 10, 'car': 1, 'bus': 2, 'truck': 2, 'jeepney': 0, 'bike': 1, 'tryke': 2, 'others': 2}
+Message:  {'timeuuid_id': 'f791e059-be7d-11f0-b681-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:09', 'total': 16, 'car': 4, 'bus': 2, 'truck': 2, 'jeepney': 0, 'bike': 5, 'tryke': 1, 'others': 2}
 Preparing message: 148
-Message:  {'timeuuid_id': 'fce90416-be7b-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:58', 'total': 8, 'car': 3, 'bus': 0, 'truck': 1, 'jeepney': 0, 'bike': 4, 'tryke': 0, 'others': 0}
+Message:  {'timeuuid_id': 'f8c493f8-be7d-11f0-b681-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:10', 'total': 8, 'car': 3, 'bus': 0, 'truck': 2, 'jeepney': 0, 'bike': 0, 'tryke': 2, 'others': 1}
 Preparing message: 149
-Message:  {'timeuuid_id': 'fce90417-be7b-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:26:59', 'total': 8, 'car': 4, 'bus': 1, 'truck': 0, 'jeepney': 1, 'bike': 2, 'tryke': 0, 'others': 0}
+Message:  {'timeuuid_id': 'f8c493f9-be7d-11f0-b681-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:11', 'total': 5, 'car': 0, 'bus': 0, 'truck': 2, 'jeepney': 1, 'bike': 0, 'tryke': 1, 'others': 1}
 Preparing message: 150
-Message:  {'timeuuid_id': 'fe1bae92-be7b-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:00', 'total': 11, 'car': 2, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 2, 'tryke': 2, 'others': 1}
+Message:  {'timeuuid_id': 'f9f7478e-be7d-11f0-b681-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:12', 'total': 10, 'car': 2, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 2, 'tryke': 1, 'others': 2}
 Preparing message: 151
-Message:  {'timeuuid_id': 'fe1bae93-be7b-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:01', 'total': 14, 'car': 0, 'bus': 2, 'truck': 2, 'jeepney': 1, 'bike': 5, 'tryke': 2, 'others': 2}
+Message:  {'timeuuid_id': 'f9f7478f-be7d-11f0-b681-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:13', 'total': 7, 'car': 0, 'bus': 2, 'truck': 2, 'jeepney': 2, 'bike': 0, 'tryke': 0, 'others': 1}
 Preparing message: 152
-Message:  {'timeuuid_id': 'ff4e2e70-be7b-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:02', 'total': 5, 'car': 1, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 2, 'tryke': 0, 'others': 1}
+Message:  {'timeuuid_id': 'fb29fb74-be7d-11f0-b681-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:14', 'total': 9, 'car': 2, 'bus': 0, 'truck': 1, 'jeepney': 2, 'bike': 1, 'tryke': 3, 'others': 0}
 Preparing message: 153
-Message:  {'timeuuid_id': 'ff4e2e71-be7b-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:03', 'total': 13, 'car': 1, 'bus': 2, 'truck': 0, 'jeepney': 2, 'bike': 4, 'tryke': 2, 'others': 2}
+Message:  {'timeuuid_id': 'fb29fb75-be7d-11f0-b681-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:15', 'total': 12, 'car': 1, 'bus': 2, 'truck': 1, 'jeepney': 2, 'bike': 1, 'tryke': 3, 'others': 2}
 Preparing message: 154
-Message:  {'timeuuid_id': '0080fd4a-be7c-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:04', 'total': 12, 'car': 3, 'bus': 1, 'truck': 1, 'jeepney': 0, 'bike': 5, 'tryke': 0, 'others': 2}
+Message:  {'timeuuid_id': 'fc5caf8c-be7d-11f0-b682-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:16', 'total': 10, 'car': 3, 'bus': 2, 'truck': 1, 'jeepney': 2, 'bike': 1, 'tryke': 1, 'others': 0}
 Preparing message: 155
-Message:  {'timeuuid_id': '0080fd4b-be7c-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:05', 'total': 6, 'car': 1, 'bus': 0, 'truck': 0, 'jeepney': 2, 'bike': 0, 'tryke': 3, 'others': 0}
+Message:  {'timeuuid_id': 'fc5caf8d-be7d-11f0-b682-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:17', 'total': 10, 'car': 1, 'bus': 1, 'truck': 0, 'jeepney': 1, 'bike': 3, 'tryke': 2, 'others': 2}
 Preparing message: 156
-Message:  {'timeuuid_id': '01b3a262-be7c-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:06', 'total': 10, 'car': 1, 'bus': 0, 'truck': 2, 'jeepney': 1, 'bike': 4, 'tryke': 2, 'others': 0}
+Message:  {'timeuuid_id': 'fd8f61b0-be7d-11f0-b683-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:18', 'total': 8, 'car': 1, 'bus': 2, 'truck': 2, 'jeepney': 1, 'bike': 2, 'tryke': 0, 'others': 0}
 Preparing message: 157
-Message:  {'timeuuid_id': '01b3a263-be7c-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:07', 'total': 12, 'car': 3, 'bus': 0, 'truck': 0, 'jeepney': 2, 'bike': 2, 'tryke': 3, 'others': 2}
+Message:  {'timeuuid_id': 'fd8f61b1-be7d-11f0-b683-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:19', 'total': 10, 'car': 0, 'bus': 2, 'truck': 2, 'jeepney': 2, 'bike': 0, 'tryke': 3, 'others': 1}
 Preparing message: 158
-Message:  {'timeuuid_id': '02e6559e-be7c-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:08', 'total': 9, 'car': 3, 'bus': 0, 'truck': 1, 'jeepney': 2, 'bike': 1, 'tryke': 0, 'others': 2}
+Message:  {'timeuuid_id': 'fec21514-be7d-11f0-b684-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:20', 'total': 17, 'car': 3, 'bus': 1, 'truck': 1, 'jeepney': 2, 'bike': 5, 'tryke': 3, 'others': 2}
 Preparing message: 159
-Message:  {'timeuuid_id': '02e6559f-be7c-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:09', 'total': 10, 'car': 2, 'bus': 0, 'truck': 2, 'jeepney': 2, 'bike': 2, 'tryke': 2, 'others': 0}
+Message:  {'timeuuid_id': 'fec21515-be7d-11f0-b684-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:21', 'total': 14, 'car': 1, 'bus': 2, 'truck': 2, 'jeepney': 2, 'bike': 5, 'tryke': 0, 'others': 2}
 Preparing message: 160
-Message:  {'timeuuid_id': '04190a24-be7c-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:10', 'total': 10, 'car': 2, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 1, 'tryke': 2, 'others': 2}
+Message:  {'timeuuid_id': 'fff4cc56-be7d-11f0-b685-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:22', 'total': 12, 'car': 3, 'bus': 0, 'truck': 2, 'jeepney': 2, 'bike': 2, 'tryke': 2, 'others': 1}
 Preparing message: 161
-Message:  {'timeuuid_id': '04190a25-be7c-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:11', 'total': 11, 'car': 4, 'bus': 2, 'truck': 0, 'jeepney': 1, 'bike': 0, 'tryke': 3, 'others': 1}
+Message:  {'timeuuid_id': 'fff4cc57-be7d-11f0-b685-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:23', 'total': 12, 'car': 3, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 5, 'tryke': 3, 'others': 0}
 Preparing message: 162
-Message:  {'timeuuid_id': '054bbda6-be7c-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:12', 'total': 10, 'car': 0, 'bus': 2, 'truck': 2, 'jeepney': 2, 'bike': 2, 'tryke': 0, 'others': 2}
+Message:  {'timeuuid_id': '012796da-be7e-11f0-b686-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:24', 'total': 8, 'car': 1, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 1, 'tryke': 0, 'others': 2}
 Preparing message: 163
-Message:  {'timeuuid_id': '054bbda7-be7c-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:13', 'total': 5, 'car': 1, 'bus': 1, 'truck': 1, 'jeepney': 0, 'bike': 1, 'tryke': 0, 'others': 1}
+Message:  {'timeuuid_id': '012796db-be7e-11f0-b686-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:25', 'total': 8, 'car': 3, 'bus': 1, 'truck': 1, 'jeepney': 2, 'bike': 1, 'tryke': 0, 'others': 0}
 Preparing message: 164
-Message:  {'timeuuid_id': '067e71aa-be7c-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:14', 'total': 13, 'car': 4, 'bus': 1, 'truck': 1, 'jeepney': 2, 'bike': 3, 'tryke': 1, 'others': 1}
+Message:  {'timeuuid_id': '025a57cc-be7e-11f0-b687-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:26', 'total': 14, 'car': 2, 'bus': 2, 'truck': 0, 'jeepney': 1, 'bike': 4, 'tryke': 3, 'others': 2}
 Preparing message: 165
-Message:  {'timeuuid_id': '067e71ab-be7c-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:15', 'total': 7, 'car': 0, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 0, 'tryke': 3, 'others': 1}
+Message:  {'timeuuid_id': '025a57cd-be7e-11f0-b687-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:27', 'total': 18, 'car': 3, 'bus': 2, 'truck': 2, 'jeepney': 1, 'bike': 5, 'tryke': 3, 'others': 2}
 Preparing message: 166
-Message:  {'timeuuid_id': '07b1248c-be7c-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:16', 'total': 11, 'car': 2, 'bus': 0, 'truck': 2, 'jeepney': 0, 'bike': 5, 'tryke': 1, 'others': 1}
+Message:  {'timeuuid_id': '038d0b8a-be7e-11f0-b688-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:28', 'total': 7, 'car': 0, 'bus': 1, 'truck': 1, 'jeepney': 1, 'bike': 0, 'tryke': 3, 'others': 1}
 Preparing message: 167
-Message:  {'timeuuid_id': '07b1248d-be7c-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:17', 'total': 6, 'car': 0, 'bus': 1, 'truck': 0, 'jeepney': 2, 'bike': 1, 'tryke': 0, 'others': 2}
+Message:  {'timeuuid_id': '038d0b8b-be7e-11f0-b688-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:29', 'total': 9, 'car': 2, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 5, 'tryke': 0, 'others': 1}
 Preparing message: 168
-Message:  {'timeuuid_id': '08e3d80e-be7c-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:18', 'total': 8, 'car': 3, 'bus': 1, 'truck': 0, 'jeepney': 2, 'bike': 1, 'tryke': 0, 'others': 1}
+Message:  {'timeuuid_id': '04bfbf34-be7e-11f0-b688-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:30', 'total': 10, 'car': 0, 'bus': 0, 'truck': 2, 'jeepney': 2, 'bike': 3, 'tryke': 3, 'others': 0}
 Preparing message: 169
-Message:  {'timeuuid_id': '08e3d80f-be7c-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:19', 'total': 5, 'car': 1, 'bus': 2, 'truck': 0, 'jeepney': 1, 'bike': 1, 'tryke': 0, 'others': 0}
+Message:  {'timeuuid_id': '04bfbf35-be7e-11f0-b688-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:31', 'total': 8, 'car': 2, 'bus': 0, 'truck': 1, 'jeepney': 1, 'bike': 3, 'tryke': 0, 'others': 1}
 Preparing message: 170
-Message:  {'timeuuid_id': '0a168b18-be7c-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:20', 'total': 12, 'car': 1, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 5, 'tryke': 0, 'others': 2}
+Message:  {'timeuuid_id': '05f1d680-be7e-11f0-b688-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:32', 'total': 15, 'car': 4, 'bus': 1, 'truck': 1, 'jeepney': 2, 'bike': 5, 'tryke': 0, 'others': 2}
 Preparing message: 171
-Message:  {'timeuuid_id': '0a168b19-be7c-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:21', 'total': 13, 'car': 2, 'bus': 0, 'truck': 2, 'jeepney': 1, 'bike': 4, 'tryke': 2, 'others': 2}
+Message:  {'timeuuid_id': '05f1d681-be7e-11f0-b688-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:33', 'total': 10, 'car': 4, 'bus': 0, 'truck': 1, 'jeepney': 0, 'bike': 5, 'tryke': 0, 'others': 0}
 Preparing message: 172
-Message:  {'timeuuid_id': '0b493f6c-be7c-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:22', 'total': 8, 'car': 1, 'bus': 1, 'truck': 0, 'jeepney': 1, 'bike': 2, 'tryke': 2, 'others': 1}
+Message:  {'timeuuid_id': '07235178-be7e-11f0-b688-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:34', 'total': 6, 'car': 0, 'bus': 1, 'truck': 1, 'jeepney': 2, 'bike': 2, 'tryke': 0, 'others': 0}
 Preparing message: 173
-Message:  {'timeuuid_id': '0b493f6d-be7c-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:23', 'total': 11, 'car': 2, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 0, 'tryke': 3, 'others': 2}
-Preparing message: 174
-Message:  {'timeuuid_id': '0c7bf532-be7c-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:24', 'total': 4, 'car': 0, 'bus': 1, 'truck': 0, 'jeepney': 0, 'bike': 3, 'tryke': 0, 'others': 0}
-Preparing message: 175
-Message:  {'timeuuid_id': '0c7bf533-be7c-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:25', 'total': 7, 'car': 0, 'bus': 2, 'truck': 1, 'jeepney': 2, 'bike': 0, 'tryke': 1, 'others': 1}
-Preparing message: 176
-Message:  {'timeuuid_id': '0daea652-be7c-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:26', 'total': 14, 'car': 3, 'bus': 0, 'truck': 1, 'jeepney': 1, 'bike': 5, 'tryke': 2, 'others': 2}
-Preparing message: 177
-Message:  {'timeuuid_id': '0daea653-be7c-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:27', 'total': 12, 'car': 1, 'bus': 1, 'truck': 1, 'jeepney': 2, 'bike': 5, 'tryke': 1, 'others': 1}
-Preparing message: 178
-Message:  {'timeuuid_id': '0ee15ae2-be7c-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:28', 'total': 6, 'car': 0, 'bus': 0, 'truck': 0, 'jeepney': 0, 'bike': 1, 'tryke': 3, 'others': 2}
-Preparing message: 179
-Message:  {'timeuuid_id': '0ee15ae3-be7c-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:29', 'total': 10, 'car': 2, 'bus': 2, 'truck': 0, 'jeepney': 1, 'bike': 4, 'tryke': 1, 'others': 0}
-Preparing message: 180
-Message:  {'timeuuid_id': '10140d88-be7c-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:30', 'total': 10, 'car': 3, 'bus': 2, 'truck': 0, 'jeepney': 2, 'bike': 1, 'tryke': 0, 'others': 2}
-Preparing message: 181
-Message:  {'timeuuid_id': '10140d89-be7c-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:31', 'total': 17, 'car': 2, 'bus': 2, 'truck': 2, 'jeepney': 2, 'bike': 5, 'tryke': 3, 'others': 1}
-Preparing message: 182
-Message:  {'timeuuid_id': '1146c420-be7c-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:32', 'total': 12, 'car': 2, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 5, 'tryke': 2, 'others': 0}
-Preparing message: 183
-Message:  {'timeuuid_id': '1146c421-be7c-11f0-b5cd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:33', 'total': 11, 'car': 4, 'bus': 0, 'truck': 2, 'jeepney': 2, 'bike': 0, 'tryke': 3, 'others': 0}
-Preparing message: 184
-Message:  {'timeuuid_id': '1278d9dc-be7c-11f0-b5ce-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:34', 'total': 3, 'car': 1, 'bus': 0, 'truck': 0, 'jeepney': 0, 'bike': 1, 'tryke': 0, 'others': 1}
-Preparing message: 185
-Message:  {'timeuuid_id': '1278d9dd-be7c-11f0-b5ce-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:35', 'total': 6, 'car': 1, 'bus': 0, 'truck': 1, 'jeepney': 0, 'bike': 2, 'tryke': 0, 'others': 2}
-Preparing message: 186
-Message:  {'timeuuid_id': '13ab6e6e-be7c-11f0-b5ce-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:36', 'total': 7, 'car': 4, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 0, 'tryke': 2, 'others': 0}
-Preparing message: 187
-Message:  {'timeuuid_id': '13ab6e6f-be7c-11f0-b5ce-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:37', 'total': 11, 'car': 2, 'bus': 2, 'truck': 2, 'jeepney': 1, 'bike': 0, 'tryke': 2, 'others': 2}
-Preparing message: 188
-Message:  {'timeuuid_id': '14de19bc-be7c-11f0-b5ce-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:38', 'total': 10, 'car': 1, 'bus': 0, 'truck': 2, 'jeepney': 1, 'bike': 3, 'tryke': 1, 'others': 2}
-Preparing message: 189
-Message:  {'timeuuid_id': '14de19bd-be7c-11f0-b5ce-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:39', 'total': 12, 'car': 3, 'bus': 0, 'truck': 2, 'jeepney': 1, 'bike': 2, 'tryke': 2, 'others': 2}
-Preparing message: 190
-Message:  {'timeuuid_id': '1610ce56-be7c-11f0-b5cf-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:40', 'total': 14, 'car': 3, 'bus': 1, 'truck': 1, 'jeepney': 1, 'bike': 3, 'tryke': 3, 'others': 2}
-Preparing message: 191
-Message:  {'timeuuid_id': '1610ce57-be7c-11f0-b5cf-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:41', 'total': 9, 'car': 1, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 4, 'tryke': 1, 'others': 0}
-Preparing message: 192
-Message:  {'timeuuid_id': '17438e3a-be7c-11f0-b5cf-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:42', 'total': 10, 'car': 1, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 4, 'tryke': 0, 'others': 1}
-Preparing message: 193
-Message:  {'timeuuid_id': '17438e3b-be7c-11f0-b5cf-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:43', 'total': 8, 'car': 0, 'bus': 2, 'truck': 2, 'jeepney': 0, 'bike': 1, 'tryke': 1, 'others': 2}
-Preparing message: 194
-Message:  {'timeuuid_id': '1876445a-be7c-11f0-b5cf-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:44', 'total': 8, 'car': 0, 'bus': 1, 'truck': 2, 'jeepney': 1, 'bike': 0, 'tryke': 2, 'others': 2}
-Preparing message: 195
-Message:  {'timeuuid_id': '1876445b-be7c-11f0-b5cf-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:45', 'total': 8, 'car': 0, 'bus': 2, 'truck': 2, 'jeepney': 1, 'bike': 0, 'tryke': 3, 'others': 0}
-Preparing message: 196
-Message:  {'timeuuid_id': '19a8e7e2-be7c-11f0-b5cf-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:46', 'total': 12, 'car': 4, 'bus': 0, 'truck': 1, 'jeepney': 0, 'bike': 5, 'tryke': 2, 'others': 0}
-Preparing message: 197
-Message:  {'timeuuid_id': '19a8e7e3-be7c-11f0-b5cf-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:47', 'total': 12, 'car': 3, 'bus': 0, 'truck': 2, 'jeepney': 2, 'bike': 2, 'tryke': 2, 'others': 1}
-Preparing message: 198
-Message:  {'timeuuid_id': '1adb9b28-be7c-11f0-b5d0-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:48', 'total': 15, 'car': 4, 'bus': 0, 'truck': 0, 'jeepney': 2, 'bike': 5, 'tryke': 2, 'others': 2}
-Preparing message: 199
-Message:  {'timeuuid_id': '1adb9b29-be7c-11f0-b5d0-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:49', 'total': 13, 'car': 4, 'bus': 0, 'truck': 1, 'jeepney': 2, 'bike': 2, 'tryke': 3, 'others': 1}
-Preparing message: 200
-Message:  {'timeuuid_id': '1c0e4fc2-be7c-11f0-b5d2-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:50', 'total': 14, 'car': 4, 'bus': 2, 'truck': 2, 'jeepney': 1, 'bike': 2, 'tryke': 3, 'others': 0}
-Preparing message: 201
-Message:  {'timeuuid_id': '1c0e4fc3-be7c-11f0-b5d2-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:51', 'total': 11, 'car': 4, 'bus': 2, 'truck': 2, 'jeepney': 1, 'bike': 0, 'tryke': 0, 'others': 2}
-Preparing message: 202
-Message:  {'timeuuid_id': '1d41036c-be7c-11f0-b5d3-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:52', 'total': 10, 'car': 1, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 5, 'tryke': 0, 'others': 0}
-Preparing message: 203
-Message:  {'timeuuid_id': '1d41036d-be7c-11f0-b5d3-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:53', 'total': 12, 'car': 2, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 4, 'tryke': 3, 'others': 2}
-Preparing message: 204
-Message:  {'timeuuid_id': '1e73b748-be7c-11f0-b5d4-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:54', 'total': 11, 'car': 1, 'bus': 1, 'truck': 2, 'jeepney': 0, 'bike': 3, 'tryke': 2, 'others': 2}
-Preparing message: 205
-Message:  {'timeuuid_id': '1e73b749-be7c-11f0-b5d4-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:55', 'total': 14, 'car': 2, 'bus': 1, 'truck': 2, 'jeepney': 2, 'bike': 2, 'tryke': 3, 'others': 2}
-Preparing message: 206
-Message:  {'timeuuid_id': '1fa61b2e-be7c-11f0-b5d4-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:56', 'total': 12, 'car': 4, 'bus': 2, 'truck': 2, 'jeepney': 1, 'bike': 0, 'tryke': 3, 'others': 0}
-Preparing message: 207
-Message:  {'timeuuid_id': '1fa61b2f-be7c-11f0-b5d4-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:57', 'total': 13, 'car': 4, 'bus': 1, 'truck': 0, 'jeepney': 2, 'bike': 2, 'tryke': 3, 'others': 1}
-Preparing message: 208
-Message:  {'timeuuid_id': '20d8da72-be7c-11f0-b5d4-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:58', 'total': 12, 'car': 2, 'bus': 1, 'truck': 1, 'jeepney': 0, 'bike': 4, 'tryke': 3, 'others': 1}
-Preparing message: 209
-Message:  {'timeuuid_id': '20d8da73-be7c-11f0-b5d4-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:27:59', 'total': 6, 'car': 0, 'bus': 0, 'truck': 1, 'jeepney': 0, 'bike': 3, 'tryke': 0, 'others': 2}
-Preparing message: 210
-Message:  {'timeuuid_id': '220b7562-be7c-11f0-b5d4-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:00', 'total': 5, 'car': 0, 'bus': 2, 'truck': 0, 'jeepney': 0, 'bike': 1, 'tryke': 0, 'others': 2}
-Preparing message: 211
-Message:  {'timeuuid_id': '220b7563-be7c-11f0-b5d4-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:01', 'total': 11, 'car': 2, 'bus': 2, 'truck': 0, 'jeepney': 1, 'bike': 2, 'tryke': 2, 'others': 2}
-Preparing message: 212
-Message:  {'timeuuid_id': '233e0eae-be7c-11f0-b5d4-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:02', 'total': 12, 'car': 3, 'bus': 2, 'truck': 2, 'jeepney': 1, 'bike': 2, 'tryke': 2, 'others': 0}
-Preparing message: 213
-Message:  {'timeuuid_id': '233e0eaf-be7c-11f0-b5d4-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:03', 'total': 13, 'car': 2, 'bus': 2, 'truck': 2, 'jeepney': 1, 'bike': 4, 'tryke': 0, 'others': 2}
-Preparing message: 214
-Message:  {'timeuuid_id': '2470c2f8-be7c-11f0-b5d7-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:04', 'total': 13, 'car': 2, 'bus': 2, 'truck': 1, 'jeepney': 2, 'bike': 1, 'tryke': 3, 'others': 2}
-Preparing message: 215
-Message:  {'timeuuid_id': '2470c2f9-be7c-11f0-b5d7-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:05', 'total': 11, 'car': 3, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 3, 'tryke': 0, 'others': 2}
-Preparing message: 216
-Message:  {'timeuuid_id': '25a37616-be7c-11f0-b5d7-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:06', 'total': 4, 'car': 0, 'bus': 2, 'truck': 2, 'jeepney': 0, 'bike': 0, 'tryke': 0, 'others': 0}
-Preparing message: 217
-Message:  {'timeuuid_id': '25a37617-be7c-11f0-b5d7-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:07', 'total': 6, 'car': 2, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 0, 'tryke': 1, 'others': 2}
-Preparing message: 218
-Message:  {'timeuuid_id': '26d6297a-be7c-11f0-b5d8-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:08', 'total': 8, 'car': 0, 'bus': 0, 'truck': 2, 'jeepney': 2, 'bike': 3, 'tryke': 0, 'others': 1}
-Preparing message: 219
-Message:  {'timeuuid_id': '26d6297b-be7c-11f0-b5d8-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:09', 'total': 9, 'car': 4, 'bus': 1, 'truck': 1, 'jeepney': 0, 'bike': 3, 'tryke': 0, 'others': 0}
-Preparing message: 220
-Message:  {'timeuuid_id': '2808dde2-be7c-11f0-b5d8-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:10', 'total': 7, 'car': 0, 'bus': 0, 'truck': 1, 'jeepney': 2, 'bike': 1, 'tryke': 3, 'others': 0}
-Preparing message: 221
-Message:  {'timeuuid_id': '2808dde3-be7c-11f0-b5d8-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:11', 'total': 13, 'car': 3, 'bus': 2, 'truck': 0, 'jeepney': 2, 'bike': 4, 'tryke': 2, 'others': 0}
-Preparing message: 222
-Message:  {'timeuuid_id': '293b910a-be7c-11f0-b5d8-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:12', 'total': 3, 'car': 1, 'bus': 0, 'truck': 0, 'jeepney': 0, 'bike': 0, 'tryke': 0, 'others': 2}
-Preparing message: 223
-Message:  {'timeuuid_id': '293b910b-be7c-11f0-b5d8-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:13', 'total': 10, 'car': 0, 'bus': 2, 'truck': 0, 'jeepney': 1, 'bike': 4, 'tryke': 2, 'others': 1}
-Preparing message: 224
-Message:  {'timeuuid_id': '2a6dd6f0-be7c-11f0-b5d8-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:14', 'total': 12, 'car': 3, 'bus': 2, 'truck': 0, 'jeepney': 0, 'bike': 5, 'tryke': 1, 'others': 1}
-Preparing message: 225
-Message:  {'timeuuid_id': '2a6dd6f1-be7c-11f0-b5d8-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:15', 'total': 10, 'car': 1, 'bus': 2, 'truck': 2, 'jeepney': 1, 'bike': 3, 'tryke': 1, 'others': 0}
-Preparing message: 226
-Message:  {'timeuuid_id': '2ba0836a-be7c-11f0-b5d9-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:16', 'total': 13, 'car': 2, 'bus': 2, 'truck': 1, 'jeepney': 2, 'bike': 3, 'tryke': 3, 'others': 0}
-Preparing message: 227
-Message:  {'timeuuid_id': '2ba0836b-be7c-11f0-b5d9-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:17', 'total': 5, 'car': 0, 'bus': 0, 'truck': 1, 'jeepney': 1, 'bike': 1, 'tryke': 0, 'others': 2}
-Preparing message: 228
-Message:  {'timeuuid_id': '2cd33818-be7c-11f0-b5de-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:18', 'total': 12, 'car': 3, 'bus': 2, 'truck': 1, 'jeepney': 2, 'bike': 4, 'tryke': 0, 'others': 0}
-Preparing message: 229
-Message:  {'timeuuid_id': '2cd33819-be7c-11f0-b5de-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:19', 'total': 12, 'car': 3, 'bus': 1, 'truck': 1, 'jeepney': 0, 'bike': 4, 'tryke': 2, 'others': 1}
-Preparing message: 230
-Message:  {'timeuuid_id': '2e05ec58-be7c-11f0-b5e0-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:20', 'total': 13, 'car': 3, 'bus': 1, 'truck': 0, 'jeepney': 1, 'bike': 5, 'tryke': 3, 'others': 0}
-Preparing message: 231
-Message:  {'timeuuid_id': '2e05ec59-be7c-11f0-b5e0-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:21', 'total': 6, 'car': 1, 'bus': 2, 'truck': 0, 'jeepney': 1, 'bike': 1, 'tryke': 0, 'others': 1}
-Preparing message: 232
-Message:  {'timeuuid_id': '2f389fda-be7c-11f0-b5e1-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:22', 'total': 8, 'car': 0, 'bus': 1, 'truck': 2, 'jeepney': 1, 'bike': 0, 'tryke': 3, 'others': 1}
-Preparing message: 233
-Message:  {'timeuuid_id': '2f389fdb-be7c-11f0-b5e1-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:23', 'total': 12, 'car': 2, 'bus': 1, 'truck': 1, 'jeepney': 0, 'bike': 4, 'tryke': 2, 'others': 2}
-Preparing message: 234
-Message:  {'timeuuid_id': '306b51e0-be7c-11f0-b5e3-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:24', 'total': 6, 'car': 0, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 2, 'tryke': 0, 'others': 0}
-Preparing message: 235
-Message:  {'timeuuid_id': '306b51e1-be7c-11f0-b5e3-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:25', 'total': 11, 'car': 4, 'bus': 1, 'truck': 0, 'jeepney': 0, 'bike': 4, 'tryke': 2, 'others': 0}
-Preparing message: 236
-Message:  {'timeuuid_id': '319e0558-be7c-11f0-b5e6-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:26', 'total': 5, 'car': 0, 'bus': 1, 'truck': 1, 'jeepney': 1, 'bike': 0, 'tryke': 1, 'others': 1}
-Preparing message: 237
-Message:  {'timeuuid_id': '319e0559-be7c-11f0-b5e6-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:27', 'total': 10, 'car': 2, 'bus': 0, 'truck': 0, 'jeepney': 0, 'bike': 5, 'tryke': 2, 'others': 1}
-Preparing message: 238
-Message:  {'timeuuid_id': '32d0ba42-be7c-11f0-b5eb-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:28', 'total': 1, 'car': 0, 'bus': 1, 'truck': 0, 'jeepney': 0, 'bike': 0, 'tryke': 0, 'others': 0}
-Preparing message: 239
-Message:  {'timeuuid_id': '32d0ba43-be7c-11f0-b5eb-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:29', 'total': 5, 'car': 0, 'bus': 0, 'truck': 0, 'jeepney': 0, 'bike': 4, 'tryke': 0, 'others': 1}
-Preparing message: 240
-Message:  {'timeuuid_id': '340379e0-be7c-11f0-b5ee-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:30', 'total': 5, 'car': 0, 'bus': 0, 'truck': 1, 'jeepney': 1, 'bike': 2, 'tryke': 1, 'others': 0}
-Preparing message: 241
-Message:  {'timeuuid_id': '340379e1-be7c-11f0-b5ee-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:31', 'total': 11, 'car': 1, 'bus': 2, 'truck': 0, 'jeepney': 2, 'bike': 4, 'tryke': 2, 'others': 0}
-Preparing message: 242
-Message:  {'timeuuid_id': '35362060-be7c-11f0-b5f0-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:32', 'total': 13, 'car': 2, 'bus': 0, 'truck': 2, 'jeepney': 0, 'bike': 4, 'tryke': 3, 'others': 2}
-Preparing message: 243
-Message:  {'timeuuid_id': '35362061-be7c-11f0-b5f0-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:33', 'total': 12, 'car': 1, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 4, 'tryke': 3, 'others': 0}
-Preparing message: 244
-Message:  {'timeuuid_id': '3668f282-be7c-11f0-b5f1-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:34', 'total': 4, 'car': 1, 'bus': 0, 'truck': 0, 'jeepney': 2, 'bike': 1, 'tryke': 0, 'others': 0}
-Preparing message: 245
-Message:  {'timeuuid_id': '3668f283-be7c-11f0-b5f1-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:35', 'total': 15, 'car': 0, 'bus': 2, 'truck': 2, 'jeepney': 2, 'bike': 5, 'tryke': 3, 'others': 1}
-Preparing message: 246
-Message:  {'timeuuid_id': '379bbe64-be7c-11f0-b5f2-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:36', 'total': 8, 'car': 3, 'bus': 0, 'truck': 0, 'jeepney': 0, 'bike': 4, 'tryke': 1, 'others': 0}
-Preparing message: 247
-Message:  {'timeuuid_id': '379bbe65-be7c-11f0-b5f2-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:37', 'total': 8, 'car': 3, 'bus': 2, 'truck': 0, 'jeepney': 0, 'bike': 3, 'tryke': 0, 'others': 0}
-Preparing message: 248
-Message:  {'timeuuid_id': '38ce1afc-be7c-11f0-b5f3-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:38', 'total': 14, 'car': 3, 'bus': 2, 'truck': 1, 'jeepney': 2, 'bike': 5, 'tryke': 0, 'others': 1}
-Preparing message: 249
-Message:  {'timeuuid_id': '38ce1afd-be7c-11f0-b5f3-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:39', 'total': 12, 'car': 3, 'bus': 0, 'truck': 1, 'jeepney': 2, 'bike': 4, 'tryke': 1, 'others': 1}
-Preparing message: 250
-Message:  {'timeuuid_id': '3a00c7e4-be7c-11f0-b5f3-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:40', 'total': 10, 'car': 2, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 1, 'tryke': 2, 'others': 2}
-Preparing message: 251
-Message:  {'timeuuid_id': '3a00c7e5-be7c-11f0-b5f3-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:41', 'total': 7, 'car': 3, 'bus': 1, 'truck': 0, 'jeepney': 0, 'bike': 3, 'tryke': 0, 'others': 0}
-Preparing message: 252
-Message:  {'timeuuid_id': '3b337bb6-be7c-11f0-b5f4-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:42', 'total': 4, 'car': 1, 'bus': 0, 'truck': 1, 'jeepney': 0, 'bike': 0, 'tryke': 0, 'others': 2}
-Preparing message: 253
-Message:  {'timeuuid_id': '3b337bb7-be7c-11f0-b5f4-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:43', 'total': 13, 'car': 4, 'bus': 0, 'truck': 1, 'jeepney': 2, 'bike': 1, 'tryke': 3, 'others': 2}
-Preparing message: 254
-Message:  {'timeuuid_id': '3c662fb0-be7c-11f0-b5f5-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:44', 'total': 11, 'car': 3, 'bus': 2, 'truck': 2, 'jeepney': 0, 'bike': 3, 'tryke': 1, 'others': 0}
-Preparing message: 255
-Message:  {'timeuuid_id': '3c662fb1-be7c-11f0-b5f5-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:45', 'total': 8, 'car': 0, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 1, 'tryke': 2, 'others': 1}
-Preparing message: 256
-Message:  {'timeuuid_id': '3d9846fc-be7c-11f0-b5f5-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:46', 'total': 14, 'car': 1, 'bus': 2, 'truck': 2, 'jeepney': 0, 'bike': 5, 'tryke': 3, 'others': 1}
-Preparing message: 257
-Message:  {'timeuuid_id': '3d9846fd-be7c-11f0-b5f5-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:47', 'total': 12, 'car': 2, 'bus': 2, 'truck': 0, 'jeepney': 2, 'bike': 3, 'tryke': 1, 'others': 2}
-Preparing message: 258
-Message:  {'timeuuid_id': '3ecaf9e8-be7c-11f0-b5f6-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:48', 'total': 9, 'car': 3, 'bus': 0, 'truck': 2, 'jeepney': 1, 'bike': 2, 'tryke': 1, 'others': 0}
-Preparing message: 259
-Message:  {'timeuuid_id': '3ecaf9e9-be7c-11f0-b5f6-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:49', 'total': 12, 'car': 4, 'bus': 1, 'truck': 2, 'jeepney': 0, 'bike': 2, 'tryke': 1, 'others': 2}
-Preparing message: 260
-Message:  {'timeuuid_id': '3ffdb01c-be7c-11f0-b5f6-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:50', 'total': 3, 'car': 0, 'bus': 2, 'truck': 0, 'jeepney': 0, 'bike': 0, 'tryke': 1, 'others': 0}
-Preparing message: 261
-Message:  {'timeuuid_id': '3ffdb01d-be7c-11f0-b5f6-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:51', 'total': 14, 'car': 2, 'bus': 2, 'truck': 2, 'jeepney': 2, 'bike': 5, 'tryke': 1, 'others': 0}
-Preparing message: 262
-Message:  {'timeuuid_id': '412fc4ac-be7c-11f0-b5f6-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:52', 'total': 6, 'car': 1, 'bus': 0, 'truck': 0, 'jeepney': 2, 'bike': 2, 'tryke': 0, 'others': 1}
-Preparing message: 263
-Message:  {'timeuuid_id': '412fc4ad-be7c-11f0-b5f6-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:53', 'total': 8, 'car': 0, 'bus': 0, 'truck': 0, 'jeepney': 2, 'bike': 4, 'tryke': 2, 'others': 0}
-Preparing message: 264
-Message:  {'timeuuid_id': '426277fc-be7c-11f0-b5f6-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:54', 'total': 9, 'car': 4, 'bus': 2, 'truck': 0, 'jeepney': 1, 'bike': 0, 'tryke': 2, 'others': 0}
-Preparing message: 265
-Message:  {'timeuuid_id': '426277fd-be7c-11f0-b5f6-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:55', 'total': 14, 'car': 4, 'bus': 0, 'truck': 2, 'jeepney': 2, 'bike': 2, 'tryke': 3, 'others': 1}
-Preparing message: 266
-Message:  {'timeuuid_id': '43952da4-be7c-11f0-b5f6-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:56', 'total': 11, 'car': 3, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 1, 'tryke': 2, 'others': 1}
-Preparing message: 267
-Message:  {'timeuuid_id': '43952da5-be7c-11f0-b5f6-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:57', 'total': 11, 'car': 2, 'bus': 1, 'truck': 2, 'jeepney': 2, 'bike': 3, 'tryke': 0, 'others': 1}
-Preparing message: 268
-Message:  {'timeuuid_id': '44c7e054-be7c-11f0-b5f6-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:58', 'total': 9, 'car': 1, 'bus': 0, 'truck': 2, 'jeepney': 0, 'bike': 2, 'tryke': 2, 'others': 2}
-Preparing message: 269
-Message:  {'timeuuid_id': '44c7e055-be7c-11f0-b5f6-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:28:59', 'total': 9, 'car': 2, 'bus': 2, 'truck': 0, 'jeepney': 1, 'bike': 2, 'tryke': 1, 'others': 1}
-Preparing message: 270
-Message:  {'timeuuid_id': '45fa93ea-be7c-11f0-b5f6-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:00', 'total': 8, 'car': 0, 'bus': 1, 'truck': 0, 'jeepney': 0, 'bike': 4, 'tryke': 3, 'others': 0}
-Preparing message: 271
-Message:  {'timeuuid_id': '45fa93eb-be7c-11f0-b5f6-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:01', 'total': 8, 'car': 4, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 1, 'tryke': 0, 'others': 2}
-Preparing message: 272
-Message:  {'timeuuid_id': '472d4a14-be7c-11f0-b5f6-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:02', 'total': 11, 'car': 4, 'bus': 2, 'truck': 0, 'jeepney': 0, 'bike': 1, 'tryke': 3, 'others': 1}
-Preparing message: 273
-Message:  {'timeuuid_id': '472d4a15-be7c-11f0-b5f6-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:03', 'total': 10, 'car': 3, 'bus': 0, 'truck': 1, 'jeepney': 1, 'bike': 3, 'tryke': 0, 'others': 2}
-Preparing message: 274
-Message:  {'timeuuid_id': '485ffb5c-be7c-11f0-b5f6-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:04', 'total': 11, 'car': 0, 'bus': 2, 'truck': 0, 'jeepney': 2, 'bike': 3, 'tryke': 3, 'others': 1}
-Preparing message: 275
-Message:  {'timeuuid_id': '485ffb5d-be7c-11f0-b5f6-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:05', 'total': 6, 'car': 0, 'bus': 0, 'truck': 0, 'jeepney': 2, 'bike': 1, 'tryke': 3, 'others': 0}
-Preparing message: 276
-Message:  {'timeuuid_id': '4992afd8-be7c-11f0-b5f6-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:06', 'total': 14, 'car': 1, 'bus': 1, 'truck': 2, 'jeepney': 2, 'bike': 5, 'tryke': 1, 'others': 2}
-Preparing message: 277
-Message:  {'timeuuid_id': '4992afd9-be7c-11f0-b5f6-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:07', 'total': 5, 'car': 0, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 4, 'tryke': 0, 'others': 0}
-Preparing message: 278
-Message:  {'timeuuid_id': '4ac5626a-be7c-11f0-b5f7-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:08', 'total': 11, 'car': 3, 'bus': 1, 'truck': 1, 'jeepney': 2, 'bike': 0, 'tryke': 3, 'others': 1}
-Preparing message: 279
-Message:  {'timeuuid_id': '4ac5626b-be7c-11f0-b5f7-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:09', 'total': 10, 'car': 0, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 5, 'tryke': 2, 'others': 0}
-Preparing message: 280
-Message:  {'timeuuid_id': '4bf81880-be7c-11f0-b5f7-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:10', 'total': 10, 'car': 2, 'bus': 1, 'truck': 1, 'jeepney': 2, 'bike': 1, 'tryke': 2, 'others': 1}
-Preparing message: 281
-Message:  {'timeuuid_id': '4bf81881-be7c-11f0-b5f7-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:11', 'total': 7, 'car': 1, 'bus': 0, 'truck': 2, 'jeepney': 2, 'bike': 0, 'tryke': 0, 'others': 2}
-Preparing message: 282
-Message:  {'timeuuid_id': '4d2ac9f0-be7c-11f0-b5f8-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:12', 'total': 6, 'car': 3, 'bus': 1, 'truck': 0, 'jeepney': 0, 'bike': 1, 'tryke': 0, 'others': 1}
-Preparing message: 283
-Message:  {'timeuuid_id': '4d2ac9f1-be7c-11f0-b5f8-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:13', 'total': 9, 'car': 0, 'bus': 0, 'truck': 2, 'jeepney': 2, 'bike': 2, 'tryke': 2, 'others': 1}
-Preparing message: 284
-Message:  {'timeuuid_id': '4e5d2ed0-be7c-11f0-b5f9-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:14', 'total': 9, 'car': 1, 'bus': 2, 'truck': 1, 'jeepney': 2, 'bike': 3, 'tryke': 0, 'others': 0}
-Preparing message: 285
-Message:  {'timeuuid_id': '4e5d2ed1-be7c-11f0-b5f9-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:15', 'total': 8, 'car': 2, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 0, 'tryke': 3, 'others': 0}
-Preparing message: 286
-Message:  {'timeuuid_id': '4f8fe27a-be7c-11f0-b5fa-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:16', 'total': 8, 'car': 0, 'bus': 2, 'truck': 0, 'jeepney': 1, 'bike': 5, 'tryke': 0, 'others': 0}
-Preparing message: 287
-Message:  {'timeuuid_id': '4f8fe27b-be7c-11f0-b5fa-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:17', 'total': 8, 'car': 3, 'bus': 0, 'truck': 2, 'jeepney': 0, 'bike': 0, 'tryke': 3, 'others': 0}
-Preparing message: 288
-Message:  {'timeuuid_id': '50c2962e-be7c-11f0-b5fa-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:18', 'total': 10, 'car': 3, 'bus': 0, 'truck': 2, 'jeepney': 2, 'bike': 2, 'tryke': 1, 'others': 0}
-Preparing message: 289
-Message:  {'timeuuid_id': '50c2962f-be7c-11f0-b5fa-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:19', 'total': 9, 'car': 2, 'bus': 1, 'truck': 2, 'jeepney': 1, 'bike': 3, 'tryke': 0, 'others': 0}
-Preparing message: 290
-Message:  {'timeuuid_id': '51f54992-be7c-11f0-b5fb-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:20', 'total': 11, 'car': 3, 'bus': 1, 'truck': 2, 'jeepney': 2, 'bike': 1, 'tryke': 0, 'others': 2}
-Preparing message: 291
-Message:  {'timeuuid_id': '51f54993-be7c-11f0-b5fb-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:21', 'total': 10, 'car': 1, 'bus': 0, 'truck': 1, 'jeepney': 2, 'bike': 4, 'tryke': 1, 'others': 1}
-Preparing message: 292
-Message:  {'timeuuid_id': '5328096c-be7c-11f0-b5fc-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:22', 'total': 8, 'car': 2, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 2, 'tryke': 3, 'others': 0}
-Preparing message: 293
-Message:  {'timeuuid_id': '5328096d-be7c-11f0-b5fc-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:23', 'total': 15, 'car': 4, 'bus': 0, 'truck': 2, 'jeepney': 2, 'bike': 3, 'tryke': 3, 'others': 1}
-Preparing message: 294
-Message:  {'timeuuid_id': '545ae278-be7c-11f0-b5fd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:24', 'total': 14, 'car': 0, 'bus': 1, 'truck': 2, 'jeepney': 2, 'bike': 5, 'tryke': 3, 'others': 1}
-Preparing message: 295
-Message:  {'timeuuid_id': '545ae279-be7c-11f0-b5fd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:25', 'total': 8, 'car': 1, 'bus': 1, 'truck': 0, 'jeepney': 1, 'bike': 3, 'tryke': 0, 'others': 2}
-Preparing message: 296
-Message:  {'timeuuid_id': '558d9744-be7c-11f0-b5fd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:26', 'total': 8, 'car': 4, 'bus': 0, 'truck': 0, 'jeepney': 2, 'bike': 1, 'tryke': 0, 'others': 1}
-Preparing message: 297
-Message:  {'timeuuid_id': '558d9745-be7c-11f0-b5fd-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:27', 'total': 8, 'car': 1, 'bus': 1, 'truck': 0, 'jeepney': 1, 'bike': 4, 'tryke': 1, 'others': 0}
-Preparing message: 298
-Message:  {'timeuuid_id': '56c067c2-be7c-11f0-b5fe-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:28', 'total': 10, 'car': 0, 'bus': 2, 'truck': 0, 'jeepney': 2, 'bike': 3, 'tryke': 3, 'others': 0}
-Preparing message: 299
-Message:  {'timeuuid_id': '56c067c3-be7c-11f0-b5fe-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:29', 'total': 11, 'car': 3, 'bus': 2, 'truck': 0, 'jeepney': 0, 'bike': 2, 'tryke': 3, 'others': 1}
-Preparing message: 300
-Message:  {'timeuuid_id': '57f31a86-be7c-11f0-b5ff-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:30', 'total': 12, 'car': 4, 'bus': 0, 'truck': 2, 'jeepney': 2, 'bike': 0, 'tryke': 3, 'others': 1}
-Preparing message: 301
-Message:  {'timeuuid_id': '57f31a87-be7c-11f0-b5ff-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:31', 'total': 8, 'car': 1, 'bus': 2, 'truck': 1, 'jeepney': 2, 'bike': 1, 'tryke': 1, 'others': 0}
-Preparing message: 302
-Message:  {'timeuuid_id': '5925ceb2-be7c-11f0-b600-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:32', 'total': 11, 'car': 4, 'bus': 1, 'truck': 0, 'jeepney': 0, 'bike': 4, 'tryke': 0, 'others': 2}
-Preparing message: 303
-Message:  {'timeuuid_id': '5925ceb3-be7c-11f0-b600-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:33', 'total': 10, 'car': 1, 'bus': 1, 'truck': 1, 'jeepney': 1, 'bike': 3, 'tryke': 1, 'others': 2}
-Preparing message: 304
-Message:  {'timeuuid_id': '5a5880fe-be7c-11f0-b601-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:34', 'total': 10, 'car': 3, 'bus': 1, 'truck': 1, 'jeepney': 1, 'bike': 0, 'tryke': 3, 'others': 1}
-Preparing message: 305
-Message:  {'timeuuid_id': '5a5880ff-be7c-11f0-b601-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:35', 'total': 10, 'car': 2, 'bus': 2, 'truck': 0, 'jeepney': 1, 'bike': 4, 'tryke': 1, 'others': 0}
-Preparing message: 306
-Message:  {'timeuuid_id': '5b8b3660-be7c-11f0-b602-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:36', 'total': 3, 'car': 1, 'bus': 0, 'truck': 0, 'jeepney': 0, 'bike': 0, 'tryke': 1, 'others': 1}
-Preparing message: 307
-Message:  {'timeuuid_id': '5b8b3661-be7c-11f0-b602-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:37', 'total': 8, 'car': 1, 'bus': 1, 'truck': 0, 'jeepney': 0, 'bike': 3, 'tryke': 3, 'others': 0}
-Preparing message: 308
-Message:  {'timeuuid_id': '5cbde8d4-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:38', 'total': 9, 'car': 4, 'bus': 0, 'truck': 1, 'jeepney': 2, 'bike': 0, 'tryke': 0, 'others': 2}
-Preparing message: 309
-Message:  {'timeuuid_id': '5cbde8d5-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:39', 'total': 12, 'car': 2, 'bus': 1, 'truck': 2, 'jeepney': 1, 'bike': 4, 'tryke': 0, 'others': 2}
-Preparing message: 310
-Message:  {'timeuuid_id': '5df09ae4-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:40', 'total': 12, 'car': 4, 'bus': 1, 'truck': 0, 'jeepney': 0, 'bike': 3, 'tryke': 3, 'others': 1}
-Preparing message: 311
-Message:  {'timeuuid_id': '5df09ae5-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:41', 'total': 9, 'car': 2, 'bus': 1, 'truck': 0, 'jeepney': 2, 'bike': 1, 'tryke': 1, 'others': 2}
-Preparing message: 312
-Message:  {'timeuuid_id': '5f23501e-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:42', 'total': 11, 'car': 4, 'bus': 0, 'truck': 1, 'jeepney': 1, 'bike': 4, 'tryke': 0, 'others': 1}
-Preparing message: 313
-Message:  {'timeuuid_id': '5f23501f-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:43', 'total': 9, 'car': 3, 'bus': 2, 'truck': 1, 'jeepney': 2, 'bike': 0, 'tryke': 0, 'others': 1}
-Preparing message: 314
-Message:  {'timeuuid_id': '60560396-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:44', 'total': 13, 'car': 3, 'bus': 1, 'truck': 1, 'jeepney': 2, 'bike': 2, 'tryke': 3, 'others': 1}
-Preparing message: 315
-Message:  {'timeuuid_id': '60560397-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:46', 'total': 6, 'car': 0, 'bus': 1, 'truck': 1, 'jeepney': 2, 'bike': 1, 'tryke': 0, 'others': 1}
-Preparing message: 316
-Message:  {'timeuuid_id': '6188b65a-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:47', 'total': 3, 'car': 0, 'bus': 0, 'truck': 1, 'jeepney': 0, 'bike': 0, 'tryke': 0, 'others': 2}
-Preparing message: 317
-Message:  {'timeuuid_id': '6188b65b-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:48', 'total': 13, 'car': 2, 'bus': 2, 'truck': 0, 'jeepney': 0, 'bike': 5, 'tryke': 3, 'others': 1}
-Preparing message: 318
-Message:  {'timeuuid_id': '62bb6d88-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:49', 'total': 8, 'car': 1, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 3, 'tryke': 1, 'others': 0}
-Preparing message: 319
-Message:  {'timeuuid_id': '62bb6d89-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:50', 'total': 8, 'car': 1, 'bus': 1, 'truck': 1, 'jeepney': 0, 'bike': 2, 'tryke': 3, 'others': 0}
-Preparing message: 320
-Message:  {'timeuuid_id': '63ee1fe8-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:51', 'total': 7, 'car': 1, 'bus': 0, 'truck': 2, 'jeepney': 1, 'bike': 0, 'tryke': 2, 'others': 1}
-Preparing message: 321
-Message:  {'timeuuid_id': '63ee1fe9-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:52', 'total': 7, 'car': 1, 'bus': 0, 'truck': 1, 'jeepney': 2, 'bike': 0, 'tryke': 2, 'others': 1}
-Preparing message: 322
-Message:  {'timeuuid_id': '6520d27a-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:53', 'total': 11, 'car': 1, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 4, 'tryke': 2, 'others': 0}
-Preparing message: 323
-Message:  {'timeuuid_id': '6520d27b-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:54', 'total': 17, 'car': 4, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 5, 'tryke': 3, 'others': 2}
-Preparing message: 324
-Message:  {'timeuuid_id': '6653864c-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:55', 'total': 16, 'car': 3, 'bus': 1, 'truck': 2, 'jeepney': 1, 'bike': 4, 'tryke': 3, 'others': 2}
-Preparing message: 325
-Message:  {'timeuuid_id': '6653864d-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:56', 'total': 8, 'car': 1, 'bus': 0, 'truck': 2, 'jeepney': 1, 'bike': 1, 'tryke': 2, 'others': 1}
-Preparing message: 326
-Message:  {'timeuuid_id': '67863b68-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:57', 'total': 13, 'car': 3, 'bus': 1, 'truck': 0, 'jeepney': 2, 'bike': 4, 'tryke': 1, 'others': 2}
-Preparing message: 327
-Message:  {'timeuuid_id': '67863b69-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:58', 'total': 10, 'car': 1, 'bus': 0, 'truck': 1, 'jeepney': 2, 'bike': 4, 'tryke': 1, 'others': 1}
-Preparing message: 328
-Message:  {'timeuuid_id': '68b8f476-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:29:59', 'total': 6, 'car': 1, 'bus': 0, 'truck': 1, 'jeepney': 1, 'bike': 1, 'tryke': 0, 'others': 2}
-Preparing message: 329
-Message:  {'timeuuid_id': '68b8f477-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:00', 'total': 9, 'car': 1, 'bus': 1, 'truck': 0, 'jeepney': 2, 'bike': 2, 'tryke': 3, 'others': 0}
-Preparing message: 330
-Message:  {'timeuuid_id': '69eba14a-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:01', 'total': 7, 'car': 0, 'bus': 1, 'truck': 2, 'jeepney': 1, 'bike': 3, 'tryke': 0, 'others': 0}
-Preparing message: 331
-Message:  {'timeuuid_id': '69eba14b-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:02', 'total': 14, 'car': 4, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 4, 'tryke': 1, 'others': 1}
-Preparing message: 332
-Message:  {'timeuuid_id': '6b1e3b40-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:03', 'total': 12, 'car': 3, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 5, 'tryke': 1, 'others': 0}
-Preparing message: 333
-Message:  {'timeuuid_id': '6b1e3b41-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:04', 'total': 13, 'car': 4, 'bus': 0, 'truck': 0, 'jeepney': 2, 'bike': 2, 'tryke': 3, 'others': 2}
-Preparing message: 334
-Message:  {'timeuuid_id': '6c50e116-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:05', 'total': 8, 'car': 1, 'bus': 0, 'truck': 1, 'jeepney': 2, 'bike': 1, 'tryke': 1, 'others': 2}
-Preparing message: 335
-Message:  {'timeuuid_id': '6c50e117-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:06', 'total': 9, 'car': 2, 'bus': 1, 'truck': 2, 'jeepney': 0, 'bike': 1, 'tryke': 2, 'others': 1}
-Preparing message: 336
-Message:  {'timeuuid_id': '6d83957e-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:07', 'total': 3, 'car': 0, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 0, 'tryke': 1, 'others': 1}
-Preparing message: 337
-Message:  {'timeuuid_id': '6d83957f-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:08', 'total': 5, 'car': 2, 'bus': 0, 'truck': 2, 'jeepney': 1, 'bike': 0, 'tryke': 0, 'others': 0}
-Preparing message: 338
-Message:  {'timeuuid_id': '6eb6487e-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:09', 'total': 6, 'car': 1, 'bus': 0, 'truck': 0, 'jeepney': 0, 'bike': 4, 'tryke': 0, 'others': 1}
-Preparing message: 339
-Message:  {'timeuuid_id': '6eb6487f-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:10', 'total': 6, 'car': 1, 'bus': 2, 'truck': 0, 'jeepney': 1, 'bike': 0, 'tryke': 2, 'others': 0}
-Preparing message: 340
-Message:  {'timeuuid_id': '6fe8fba6-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:11', 'total': 9, 'car': 2, 'bus': 1, 'truck': 2, 'jeepney': 2, 'bike': 0, 'tryke': 1, 'others': 1}
-Preparing message: 341
-Message:  {'timeuuid_id': '6fe8fba7-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:12', 'total': 11, 'car': 1, 'bus': 0, 'truck': 2, 'jeepney': 2, 'bike': 5, 'tryke': 1, 'others': 0}
-Preparing message: 342
-Message:  {'timeuuid_id': '711bbebe-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:13', 'total': 11, 'car': 2, 'bus': 1, 'truck': 1, 'jeepney': 0, 'bike': 5, 'tryke': 1, 'others': 1}
-Preparing message: 343
-Message:  {'timeuuid_id': '711bbebf-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:14', 'total': 14, 'car': 0, 'bus': 2, 'truck': 2, 'jeepney': 2, 'bike': 5, 'tryke': 1, 'others': 2}
-Preparing message: 344
-Message:  {'timeuuid_id': '724e63a4-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:15', 'total': 12, 'car': 4, 'bus': 0, 'truck': 1, 'jeepney': 2, 'bike': 3, 'tryke': 0, 'others': 2}
-Preparing message: 345
-Message:  {'timeuuid_id': '724e63a5-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:16', 'total': 11, 'car': 2, 'bus': 1, 'truck': 0, 'jeepney': 2, 'bike': 4, 'tryke': 0, 'others': 2}
-Preparing message: 346
-Message:  {'timeuuid_id': '7381390e-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:17', 'total': 13, 'car': 2, 'bus': 2, 'truck': 2, 'jeepney': 2, 'bike': 3, 'tryke': 0, 'others': 2}
-Preparing message: 347
-Message:  {'timeuuid_id': '7381390f-be7c-11f0-b603-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:18', 'total': 10, 'car': 1, 'bus': 2, 'truck': 2, 'jeepney': 0, 'bike': 3, 'tryke': 0, 'others': 2}
-Preparing message: 348
-Message:  {'timeuuid_id': '74b3fe60-be7c-11f0-b604-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:19', 'total': 10, 'car': 0, 'bus': 1, 'truck': 0, 'jeepney': 2, 'bike': 3, 'tryke': 2, 'others': 2}
-Preparing message: 349
-Message:  {'timeuuid_id': '74b3fe61-be7c-11f0-b604-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:20', 'total': 6, 'car': 3, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 0, 'tryke': 0, 'others': 0}
-Preparing message: 350
-Message:  {'timeuuid_id': '75e6a4fe-be7c-11f0-b605-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:21', 'total': 9, 'car': 1, 'bus': 1, 'truck': 0, 'jeepney': 1, 'bike': 3, 'tryke': 2, 'others': 1}
-Preparing message: 351
-Message:  {'timeuuid_id': '75e6a4ff-be7c-11f0-b605-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:22', 'total': 11, 'car': 4, 'bus': 2, 'truck': 0, 'jeepney': 2, 'bike': 2, 'tryke': 1, 'others': 0}
-Preparing message: 352
-Message:  {'timeuuid_id': '77197856-be7c-11f0-b606-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:23', 'total': 11, 'car': 4, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 2, 'tryke': 3, 'others': 1}
-Preparing message: 353
-Message:  {'timeuuid_id': '77197857-be7c-11f0-b606-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:24', 'total': 14, 'car': 4, 'bus': 1, 'truck': 2, 'jeepney': 0, 'bike': 4, 'tryke': 1, 'others': 2}
-Preparing message: 354
-Message:  {'timeuuid_id': '784c32b8-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:25', 'total': 8, 'car': 1, 'bus': 1, 'truck': 0, 'jeepney': 1, 'bike': 5, 'tryke': 0, 'others': 0}
-Preparing message: 355
-Message:  {'timeuuid_id': '784c32b9-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:26', 'total': 17, 'car': 4, 'bus': 2, 'truck': 1, 'jeepney': 2, 'bike': 4, 'tryke': 2, 'others': 2}
-Preparing message: 356
-Message:  {'timeuuid_id': '797ee82e-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:27', 'total': 11, 'car': 2, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 2, 'tryke': 3, 'others': 1}
-Preparing message: 357
-Message:  {'timeuuid_id': '797ee82f-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:28', 'total': 12, 'car': 4, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 2, 'tryke': 2, 'others': 1}
-Preparing message: 358
-Message:  {'timeuuid_id': '7ab19a3e-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:29', 'total': 9, 'car': 0, 'bus': 1, 'truck': 2, 'jeepney': 0, 'bike': 5, 'tryke': 0, 'others': 1}
-Preparing message: 359
-Message:  {'timeuuid_id': '7ab19a3f-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:30', 'total': 12, 'car': 2, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 5, 'tryke': 0, 'others': 1}
-Preparing message: 360
-Message:  {'timeuuid_id': '7be3e024-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:31', 'total': 8, 'car': 0, 'bus': 1, 'truck': 2, 'jeepney': 0, 'bike': 3, 'tryke': 0, 'others': 2}
-Preparing message: 361
-Message:  {'timeuuid_id': '7be3e025-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:32', 'total': 12, 'car': 0, 'bus': 1, 'truck': 2, 'jeepney': 1, 'bike': 5, 'tryke': 2, 'others': 1}
-Preparing message: 362
-Message:  {'timeuuid_id': '7d166eda-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:33', 'total': 11, 'car': 1, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 3, 'tryke': 2, 'others': 1}
-Preparing message: 363
-Message:  {'timeuuid_id': '7d166edb-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:34', 'total': 11, 'car': 0, 'bus': 1, 'truck': 0, 'jeepney': 2, 'bike': 5, 'tryke': 3, 'others': 0}
-Preparing message: 364
-Message:  {'timeuuid_id': '7e49359e-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:35', 'total': 6, 'car': 2, 'bus': 2, 'truck': 0, 'jeepney': 1, 'bike': 0, 'tryke': 0, 'others': 1}
-Preparing message: 365
-Message:  {'timeuuid_id': '7e49359f-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:36', 'total': 12, 'car': 4, 'bus': 2, 'truck': 2, 'jeepney': 0, 'bike': 1, 'tryke': 2, 'others': 1}
-Preparing message: 366
-Message:  {'timeuuid_id': '7f7c0090-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:37', 'total': 9, 'car': 3, 'bus': 0, 'truck': 1, 'jeepney': 1, 'bike': 0, 'tryke': 3, 'others': 1}
-Preparing message: 367
-Message:  {'timeuuid_id': '7f7c0091-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:38', 'total': 13, 'car': 4, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 0, 'tryke': 3, 'others': 2}
-Preparing message: 368
-Message:  {'timeuuid_id': '80aea832-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:39', 'total': 6, 'car': 4, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 0, 'tryke': 0, 'others': 1}
-Preparing message: 369
-Message:  {'timeuuid_id': '80aea833-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:40', 'total': 10, 'car': 0, 'bus': 1, 'truck': 0, 'jeepney': 2, 'bike': 3, 'tryke': 3, 'others': 1}
-Preparing message: 370
-Message:  {'timeuuid_id': '81e15c0e-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:41', 'total': 9, 'car': 4, 'bus': 1, 'truck': 0, 'jeepney': 1, 'bike': 0, 'tryke': 2, 'others': 1}
-Preparing message: 371
-Message:  {'timeuuid_id': '81e15c0f-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:42', 'total': 11, 'car': 2, 'bus': 1, 'truck': 2, 'jeepney': 1, 'bike': 3, 'tryke': 0, 'others': 2}
-Preparing message: 372
-Message:  {'timeuuid_id': '83140efa-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:43', 'total': 6, 'car': 2, 'bus': 1, 'truck': 1, 'jeepney': 0, 'bike': 0, 'tryke': 0, 'others': 2}
-Preparing message: 373
-Message:  {'timeuuid_id': '83140efb-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:44', 'total': 11, 'car': 1, 'bus': 0, 'truck': 2, 'jeepney': 1, 'bike': 2, 'tryke': 3, 'others': 2}
-Preparing message: 374
-Message:  {'timeuuid_id': '8446c2c2-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:45', 'total': 14, 'car': 4, 'bus': 0, 'truck': 2, 'jeepney': 2, 'bike': 5, 'tryke': 1, 'others': 0}
-Preparing message: 375
-Message:  {'timeuuid_id': '8446c2c3-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:46', 'total': 7, 'car': 3, 'bus': 0, 'truck': 1, 'jeepney': 0, 'bike': 0, 'tryke': 3, 'others': 0}
-Preparing message: 376
-Message:  {'timeuuid_id': '85797748-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:47', 'total': 5, 'car': 1, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 1, 'tryke': 2, 'others': 0}
-Preparing message: 377
-Message:  {'timeuuid_id': '85797749-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:48', 'total': 8, 'car': 3, 'bus': 0, 'truck': 2, 'jeepney': 0, 'bike': 0, 'tryke': 2, 'others': 1}
-Preparing message: 378
-Message:  {'timeuuid_id': '86ac2a2a-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:49', 'total': 8, 'car': 0, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 3, 'tryke': 0, 'others': 2}
-Preparing message: 379
-Message:  {'timeuuid_id': '86ac2a2b-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:50', 'total': 15, 'car': 3, 'bus': 1, 'truck': 2, 'jeepney': 2, 'bike': 4, 'tryke': 2, 'others': 1}
-Preparing message: 380
-Message:  {'timeuuid_id': '87deeb08-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:51', 'total': 13, 'car': 1, 'bus': 2, 'truck': 1, 'jeepney': 2, 'bike': 2, 'tryke': 3, 'others': 2}
-Preparing message: 381
-Message:  {'timeuuid_id': '87deeb09-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:52', 'total': 8, 'car': 4, 'bus': 2, 'truck': 0, 'jeepney': 1, 'bike': 0, 'tryke': 0, 'others': 1}
-Preparing message: 382
-Message:  {'timeuuid_id': '8911c3a6-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:53', 'total': 11, 'car': 4, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 0, 'tryke': 3, 'others': 0}
-Preparing message: 383
-Message:  {'timeuuid_id': '8911c3a7-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:54', 'total': 8, 'car': 1, 'bus': 0, 'truck': 1, 'jeepney': 1, 'bike': 1, 'tryke': 3, 'others': 1}
-Preparing message: 384
-Message:  {'timeuuid_id': '8a4404d2-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:55', 'total': 11, 'car': 4, 'bus': 2, 'truck': 0, 'jeepney': 2, 'bike': 1, 'tryke': 1, 'others': 1}
-Preparing message: 385
-Message:  {'timeuuid_id': '8a4404d3-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:56', 'total': 9, 'car': 2, 'bus': 2, 'truck': 2, 'jeepney': 1, 'bike': 1, 'tryke': 0, 'others': 1}
-Preparing message: 386
-Message:  {'timeuuid_id': '8b76aa08-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:57', 'total': 8, 'car': 2, 'bus': 1, 'truck': 2, 'jeepney': 1, 'bike': 0, 'tryke': 2, 'others': 0}
-Preparing message: 387
-Message:  {'timeuuid_id': '8b76aa09-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:58', 'total': 13, 'car': 3, 'bus': 2, 'truck': 2, 'jeepney': 1, 'bike': 3, 'tryke': 1, 'others': 1}
-Preparing message: 388
-Message:  {'timeuuid_id': '8ca95d4e-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:30:59', 'total': 12, 'car': 3, 'bus': 1, 'truck': 1, 'jeepney': 1, 'bike': 4, 'tryke': 2, 'others': 0}
-Preparing message: 389
-Message:  {'timeuuid_id': '8ca95d4f-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:00', 'total': 8, 'car': 1, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 3, 'tryke': 1, 'others': 2}
-Preparing message: 390
-Message:  {'timeuuid_id': '8ddb7198-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:01', 'total': 11, 'car': 2, 'bus': 1, 'truck': 1, 'jeepney': 0, 'bike': 4, 'tryke': 1, 'others': 2}
-Preparing message: 391
-Message:  {'timeuuid_id': '8ddb7199-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:02', 'total': 10, 'car': 0, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 2, 'tryke': 2, 'others': 2}
-Preparing message: 392
-Message:  {'timeuuid_id': '8f0e2858-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:03', 'total': 10, 'car': 3, 'bus': 1, 'truck': 1, 'jeepney': 1, 'bike': 1, 'tryke': 1, 'others': 2}
-Preparing message: 393
-Message:  {'timeuuid_id': '8f0e2859-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:04', 'total': 11, 'car': 3, 'bus': 1, 'truck': 1, 'jeepney': 1, 'bike': 2, 'tryke': 2, 'others': 1}
-Preparing message: 394
-Message:  {'timeuuid_id': '9040dcde-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:05', 'total': 12, 'car': 3, 'bus': 2, 'truck': 2, 'jeepney': 0, 'bike': 0, 'tryke': 3, 'others': 2}
-Preparing message: 395
-Message:  {'timeuuid_id': '9040dcdf-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:06', 'total': 7, 'car': 1, 'bus': 0, 'truck': 2, 'jeepney': 2, 'bike': 2, 'tryke': 0, 'others': 0}
-Preparing message: 396
-Message:  {'timeuuid_id': '91739024-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:07', 'total': 13, 'car': 2, 'bus': 1, 'truck': 0, 'jeepney': 2, 'bike': 3, 'tryke': 3, 'others': 2}
-Preparing message: 397
-Message:  {'timeuuid_id': '91739025-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:08', 'total': 11, 'car': 2, 'bus': 0, 'truck': 2, 'jeepney': 2, 'bike': 2, 'tryke': 3, 'others': 0}
-Preparing message: 398
-Message:  {'timeuuid_id': '92a64540-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:09', 'total': 12, 'car': 2, 'bus': 2, 'truck': 2, 'jeepney': 1, 'bike': 4, 'tryke': 0, 'others': 1}
-Preparing message: 399
-Message:  {'timeuuid_id': '92a64541-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:10', 'total': 5, 'car': 4, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 0, 'tryke': 0, 'others': 0}
-Preparing message: 400
-Message:  {'timeuuid_id': '93d8f75a-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:11', 'total': 6, 'car': 2, 'bus': 1, 'truck': 0, 'jeepney': 0, 'bike': 0, 'tryke': 1, 'others': 2}
-Preparing message: 401
-Message:  {'timeuuid_id': '93d8f75b-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:12', 'total': 11, 'car': 2, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 2, 'tryke': 2, 'others': 2}
-Preparing message: 402
-Message:  {'timeuuid_id': '950bab40-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:13', 'total': 13, 'car': 3, 'bus': 2, 'truck': 2, 'jeepney': 2, 'bike': 0, 'tryke': 2, 'others': 2}
-Preparing message: 403
-Message:  {'timeuuid_id': '950bab41-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:14', 'total': 8, 'car': 1, 'bus': 0, 'truck': 1, 'jeepney': 2, 'bike': 0, 'tryke': 3, 'others': 1}
-Preparing message: 404
-Message:  {'timeuuid_id': '963e5e2c-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:15', 'total': 9, 'car': 3, 'bus': 2, 'truck': 2, 'jeepney': 0, 'bike': 1, 'tryke': 1, 'others': 0}
-Preparing message: 405
-Message:  {'timeuuid_id': '963e5e2d-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:16', 'total': 9, 'car': 2, 'bus': 0, 'truck': 0, 'jeepney': 0, 'bike': 5, 'tryke': 0, 'others': 2}
-Preparing message: 406
-Message:  {'timeuuid_id': '977111cc-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:17', 'total': 10, 'car': 1, 'bus': 1, 'truck': 0, 'jeepney': 0, 'bike': 5, 'tryke': 1, 'others': 2}
-Preparing message: 407
-Message:  {'timeuuid_id': '977111cd-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:18', 'total': 10, 'car': 1, 'bus': 0, 'truck': 1, 'jeepney': 1, 'bike': 4, 'tryke': 2, 'others': 1}
-Preparing message: 408
-Message:  {'timeuuid_id': '98a32986-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:19', 'total': 12, 'car': 1, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 5, 'tryke': 2, 'others': 1}
-Preparing message: 409
-Message:  {'timeuuid_id': '98a32987-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:20', 'total': 16, 'car': 3, 'bus': 2, 'truck': 0, 'jeepney': 2, 'bike': 4, 'tryke': 3, 'others': 2}
-Preparing message: 410
-Message:  {'timeuuid_id': '99d5dcd6-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:21', 'total': 15, 'car': 4, 'bus': 2, 'truck': 0, 'jeepney': 0, 'bike': 5, 'tryke': 3, 'others': 1}
-Preparing message: 411
-Message:  {'timeuuid_id': '99d5dcd7-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:22', 'total': 5, 'car': 1, 'bus': 2, 'truck': 0, 'jeepney': 1, 'bike': 1, 'tryke': 0, 'others': 0}
-Preparing message: 412
-Message:  {'timeuuid_id': '9b07f47c-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:23', 'total': 17, 'car': 2, 'bus': 2, 'truck': 2, 'jeepney': 2, 'bike': 5, 'tryke': 2, 'others': 2}
-Preparing message: 413
-Message:  {'timeuuid_id': '9b07f47d-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:24', 'total': 6, 'car': 1, 'bus': 1, 'truck': 0, 'jeepney': 1, 'bike': 3, 'tryke': 0, 'others': 0}
-Preparing message: 414
-Message:  {'timeuuid_id': '9c3aa7d6-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:25', 'total': 5, 'car': 0, 'bus': 0, 'truck': 0, 'jeepney': 0, 'bike': 3, 'tryke': 2, 'others': 0}
-Preparing message: 415
-Message:  {'timeuuid_id': '9c3aa7d7-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:26', 'total': 5, 'car': 1, 'bus': 0, 'truck': 1, 'jeepney': 1, 'bike': 0, 'tryke': 0, 'others': 2}
-Preparing message: 416
-Message:  {'timeuuid_id': '9d6d5be4-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:27', 'total': 10, 'car': 3, 'bus': 0, 'truck': 1, 'jeepney': 1, 'bike': 0, 'tryke': 3, 'others': 2}
-Preparing message: 417
-Message:  {'timeuuid_id': '9d6d5be5-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:28', 'total': 8, 'car': 4, 'bus': 1, 'truck': 2, 'jeepney': 0, 'bike': 0, 'tryke': 0, 'others': 1}
-Preparing message: 418
-Message:  {'timeuuid_id': '9ea01c5e-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:29', 'total': 10, 'car': 0, 'bus': 1, 'truck': 0, 'jeepney': 2, 'bike': 4, 'tryke': 3, 'others': 0}
-Preparing message: 419
-Message:  {'timeuuid_id': '9ea01c5f-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:30', 'total': 7, 'car': 2, 'bus': 1, 'truck': 1, 'jeepney': 1, 'bike': 2, 'tryke': 0, 'others': 0}
-Preparing message: 420
-Message:  {'timeuuid_id': '9fd2c39c-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:31', 'total': 8, 'car': 4, 'bus': 2, 'truck': 0, 'jeepney': 1, 'bike': 0, 'tryke': 0, 'others': 1}
-Preparing message: 421
-Message:  {'timeuuid_id': '9fd2c39d-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:32', 'total': 17, 'car': 4, 'bus': 0, 'truck': 2, 'jeepney': 2, 'bike': 4, 'tryke': 3, 'others': 2}
-Preparing message: 422
-Message:  {'timeuuid_id': 'a1057c1e-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:33', 'total': 14, 'car': 4, 'bus': 0, 'truck': 1, 'jeepney': 1, 'bike': 3, 'tryke': 3, 'others': 2}
-Preparing message: 423
-Message:  {'timeuuid_id': 'a1057c1f-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:34', 'total': 13, 'car': 2, 'bus': 2, 'truck': 0, 'jeepney': 0, 'bike': 5, 'tryke': 3, 'others': 1}
-Preparing message: 424
-Message:  {'timeuuid_id': 'a2385016-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:35', 'total': 12, 'car': 1, 'bus': 2, 'truck': 1, 'jeepney': 2, 'bike': 3, 'tryke': 2, 'others': 1}
-Preparing message: 425
-Message:  {'timeuuid_id': 'a2385017-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:36', 'total': 10, 'car': 3, 'bus': 0, 'truck': 2, 'jeepney': 0, 'bike': 2, 'tryke': 2, 'others': 1}
-Preparing message: 426
-Message:  {'timeuuid_id': 'a36b053c-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:37', 'total': 6, 'car': 1, 'bus': 1, 'truck': 1, 'jeepney': 0, 'bike': 2, 'tryke': 0, 'others': 1}
-Preparing message: 427
-Message:  {'timeuuid_id': 'a36b053d-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:38', 'total': 9, 'car': 0, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 5, 'tryke': 1, 'others': 0}
-Preparing message: 428
-Message:  {'timeuuid_id': 'a49db896-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:39', 'total': 10, 'car': 2, 'bus': 1, 'truck': 1, 'jeepney': 2, 'bike': 1, 'tryke': 3, 'others': 0}
-Preparing message: 429
-Message:  {'timeuuid_id': 'a49db897-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:40', 'total': 10, 'car': 0, 'bus': 1, 'truck': 0, 'jeepney': 2, 'bike': 2, 'tryke': 3, 'others': 2}
-Preparing message: 430
-Message:  {'timeuuid_id': 'a5d06cd6-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:41', 'total': 12, 'car': 0, 'bus': 2, 'truck': 2, 'jeepney': 2, 'bike': 4, 'tryke': 0, 'others': 2}
-Preparing message: 431
-Message:  {'timeuuid_id': 'a5d06cd7-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:42', 'total': 12, 'car': 1, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 5, 'tryke': 2, 'others': 0}
-Preparing message: 432
-Message:  {'timeuuid_id': 'a70323b4-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:43', 'total': 14, 'car': 3, 'bus': 1, 'truck': 1, 'jeepney': 0, 'bike': 4, 'tryke': 3, 'others': 2}
-Preparing message: 433
-Message:  {'timeuuid_id': 'a70323b5-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:44', 'total': 9, 'car': 3, 'bus': 0, 'truck': 1, 'jeepney': 0, 'bike': 3, 'tryke': 0, 'others': 2}
-Preparing message: 434
-Message:  {'timeuuid_id': 'a835e50a-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:45', 'total': 11, 'car': 1, 'bus': 0, 'truck': 1, 'jeepney': 1, 'bike': 3, 'tryke': 3, 'others': 2}
-Preparing message: 435
-Message:  {'timeuuid_id': 'a835e50b-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:46', 'total': 18, 'car': 4, 'bus': 2, 'truck': 2, 'jeepney': 2, 'bike': 5, 'tryke': 2, 'others': 1}
-Preparing message: 436
-Message:  {'timeuuid_id': 'a968887e-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:47', 'total': 10, 'car': 3, 'bus': 0, 'truck': 2, 'jeepney': 2, 'bike': 3, 'tryke': 0, 'others': 0}
-Preparing message: 437
-Message:  {'timeuuid_id': 'a968887f-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:48', 'total': 12, 'car': 3, 'bus': 2, 'truck': 1, 'jeepney': 2, 'bike': 1, 'tryke': 2, 'others': 1}
-Preparing message: 438
-Message:  {'timeuuid_id': 'aa9b3c64-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:49', 'total': 8, 'car': 1, 'bus': 0, 'truck': 1, 'jeepney': 2, 'bike': 3, 'tryke': 1, 'others': 0}
-Preparing message: 439
-Message:  {'timeuuid_id': 'aa9b3c65-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:50', 'total': 8, 'car': 3, 'bus': 1, 'truck': 1, 'jeepney': 0, 'bike': 0, 'tryke': 1, 'others': 2}
-Preparing message: 440
-Message:  {'timeuuid_id': 'abcdee88-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:51', 'total': 4, 'car': 0, 'bus': 0, 'truck': 1, 'jeepney': 1, 'bike': 1, 'tryke': 0, 'others': 1}
-Preparing message: 441
-Message:  {'timeuuid_id': 'abcdee89-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:52', 'total': 11, 'car': 1, 'bus': 1, 'truck': 1, 'jeepney': 1, 'bike': 4, 'tryke': 2, 'others': 1}
-Preparing message: 442
-Message:  {'timeuuid_id': 'ad00a1b0-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:53', 'total': 11, 'car': 4, 'bus': 1, 'truck': 2, 'jeepney': 1, 'bike': 0, 'tryke': 1, 'others': 2}
-Preparing message: 443
-Message:  {'timeuuid_id': 'ad00a1b1-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:54', 'total': 7, 'car': 0, 'bus': 1, 'truck': 1, 'jeepney': 0, 'bike': 3, 'tryke': 1, 'others': 1}
-Preparing message: 444
-Message:  {'timeuuid_id': 'ae335654-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:55', 'total': 13, 'car': 4, 'bus': 1, 'truck': 1, 'jeepney': 0, 'bike': 5, 'tryke': 0, 'others': 2}
-Preparing message: 445
-Message:  {'timeuuid_id': 'ae335655-be7c-11f0-b607-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:56', 'total': 8, 'car': 1, 'bus': 2, 'truck': 2, 'jeepney': 0, 'bike': 0, 'tryke': 1, 'others': 2}
-Preparing message: 446
-Message:  {'timeuuid_id': 'af66148a-be7c-11f0-b608-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:57', 'total': 13, 'car': 2, 'bus': 2, 'truck': 0, 'jeepney': 2, 'bike': 4, 'tryke': 2, 'others': 1}
-Preparing message: 447
-Message:  {'timeuuid_id': 'af66148b-be7c-11f0-b608-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:58', 'total': 8, 'car': 0, 'bus': 1, 'truck': 0, 'jeepney': 2, 'bike': 5, 'tryke': 0, 'others': 0}
-Preparing message: 448
-Message:  {'timeuuid_id': 'b098bd62-be7c-11f0-b609-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:31:59', 'total': 11, 'car': 4, 'bus': 2, 'truck': 0, 'jeepney': 0, 'bike': 2, 'tryke': 3, 'others': 0}
-Preparing message: 449
-Message:  {'timeuuid_id': 'b098bd63-be7c-11f0-b609-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:00', 'total': 10, 'car': 2, 'bus': 0, 'truck': 2, 'jeepney': 2, 'bike': 1, 'tryke': 2, 'others': 1}
-Preparing message: 450
-Message:  {'timeuuid_id': 'b1cb7e72-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:01', 'total': 12, 'car': 2, 'bus': 0, 'truck': 2, 'jeepney': 0, 'bike': 4, 'tryke': 3, 'others': 1}
-Preparing message: 451
-Message:  {'timeuuid_id': 'b1cb7e73-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:02', 'total': 7, 'car': 2, 'bus': 0, 'truck': 0, 'jeepney': 2, 'bike': 0, 'tryke': 3, 'others': 0}
-Preparing message: 452
-Message:  {'timeuuid_id': 'b2fe4b80-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:03', 'total': 8, 'car': 2, 'bus': 2, 'truck': 0, 'jeepney': 0, 'bike': 2, 'tryke': 1, 'others': 1}
-Preparing message: 453
-Message:  {'timeuuid_id': 'b2fe4b81-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:04', 'total': 3, 'car': 0, 'bus': 0, 'truck': 0, 'jeepney': 0, 'bike': 3, 'tryke': 0, 'others': 0}
-Preparing message: 454
-Message:  {'timeuuid_id': 'b430ffe8-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:05', 'total': 11, 'car': 0, 'bus': 1, 'truck': 1, 'jeepney': 2, 'bike': 2, 'tryke': 3, 'others': 2}
-Preparing message: 455
-Message:  {'timeuuid_id': 'b430ffe9-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:06', 'total': 3, 'car': 0, 'bus': 0, 'truck': 1, 'jeepney': 1, 'bike': 1, 'tryke': 0, 'others': 0}
-Preparing message: 456
-Message:  {'timeuuid_id': 'b563b284-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:07', 'total': 11, 'car': 2, 'bus': 1, 'truck': 1, 'jeepney': 2, 'bike': 3, 'tryke': 2, 'others': 0}
-Preparing message: 457
-Message:  {'timeuuid_id': 'b563b285-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:08', 'total': 12, 'car': 3, 'bus': 1, 'truck': 2, 'jeepney': 0, 'bike': 1, 'tryke': 3, 'others': 2}
-Preparing message: 458
-Message:  {'timeuuid_id': 'b6966674-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:09', 'total': 10, 'car': 1, 'bus': 1, 'truck': 1, 'jeepney': 1, 'bike': 4, 'tryke': 2, 'others': 0}
-Preparing message: 459
-Message:  {'timeuuid_id': 'b6966675-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:10', 'total': 13, 'car': 2, 'bus': 2, 'truck': 2, 'jeepney': 0, 'bike': 4, 'tryke': 1, 'others': 2}
-Preparing message: 460
-Message:  {'timeuuid_id': 'b7c8cb86-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:11', 'total': 14, 'car': 0, 'bus': 2, 'truck': 2, 'jeepney': 0, 'bike': 5, 'tryke': 3, 'others': 2}
-Preparing message: 461
-Message:  {'timeuuid_id': 'b7c8cb87-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:12', 'total': 13, 'car': 4, 'bus': 1, 'truck': 2, 'jeepney': 1, 'bike': 3, 'tryke': 2, 'others': 0}
-Preparing message: 462
-Message:  {'timeuuid_id': 'b8fb7fd0-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:13', 'total': 6, 'car': 1, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 0, 'tryke': 3, 'others': 1}
-Preparing message: 463
-Message:  {'timeuuid_id': 'b8fb7fd1-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:14', 'total': 15, 'car': 3, 'bus': 1, 'truck': 2, 'jeepney': 1, 'bike': 4, 'tryke': 3, 'others': 1}
-Preparing message: 464
-Message:  {'timeuuid_id': 'ba2e33de-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:15', 'total': 9, 'car': 3, 'bus': 0, 'truck': 1, 'jeepney': 2, 'bike': 0, 'tryke': 1, 'others': 2}
-Preparing message: 465
-Message:  {'timeuuid_id': 'ba2e33df-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:16', 'total': 9, 'car': 2, 'bus': 0, 'truck': 0, 'jeepney': 1, 'bike': 3, 'tryke': 3, 'others': 0}
-Preparing message: 466
-Message:  {'timeuuid_id': 'bb60e94a-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:17', 'total': 10, 'car': 2, 'bus': 1, 'truck': 2, 'jeepney': 0, 'bike': 2, 'tryke': 3, 'others': 0}
-Preparing message: 467
-Message:  {'timeuuid_id': 'bb60e94b-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:18', 'total': 10, 'car': 0, 'bus': 2, 'truck': 0, 'jeepney': 2, 'bike': 1, 'tryke': 3, 'others': 2}
-Preparing message: 468
-Message:  {'timeuuid_id': 'bc939ce0-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:19', 'total': 8, 'car': 1, 'bus': 0, 'truck': 2, 'jeepney': 1, 'bike': 1, 'tryke': 2, 'others': 1}
-Preparing message: 469
-Message:  {'timeuuid_id': 'bc939ce1-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:20', 'total': 6, 'car': 1, 'bus': 1, 'truck': 0, 'jeepney': 2, 'bike': 0, 'tryke': 2, 'others': 0}
-Preparing message: 470
-Message:  {'timeuuid_id': 'bdc64e14-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:21', 'total': 14, 'car': 2, 'bus': 1, 'truck': 1, 'jeepney': 2, 'bike': 3, 'tryke': 3, 'others': 2}
-Preparing message: 471
-Message:  {'timeuuid_id': 'bdc64e15-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:22', 'total': 14, 'car': 4, 'bus': 0, 'truck': 1, 'jeepney': 2, 'bike': 5, 'tryke': 2, 'others': 0}
-Preparing message: 472
-Message:  {'timeuuid_id': 'bef901fa-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:23', 'total': 6, 'car': 1, 'bus': 0, 'truck': 1, 'jeepney': 1, 'bike': 2, 'tryke': 0, 'others': 1}
-Preparing message: 473
-Message:  {'timeuuid_id': 'bef901fb-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:24', 'total': 10, 'car': 4, 'bus': 0, 'truck': 1, 'jeepney': 1, 'bike': 1, 'tryke': 1, 'others': 2}
-Preparing message: 474
-Message:  {'timeuuid_id': 'c02bb4e6-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:25', 'total': 10, 'car': 4, 'bus': 2, 'truck': 0, 'jeepney': 2, 'bike': 1, 'tryke': 1, 'others': 0}
-Preparing message: 475
-Message:  {'timeuuid_id': 'c02bb4e7-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:26', 'total': 7, 'car': 1, 'bus': 2, 'truck': 1, 'jeepney': 1, 'bike': 0, 'tryke': 0, 'others': 2}
-Preparing message: 476
-Message:  {'timeuuid_id': 'c15e6b38-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:27', 'total': 10, 'car': 1, 'bus': 0, 'truck': 1, 'jeepney': 1, 'bike': 4, 'tryke': 1, 'others': 2}
-Preparing message: 477
-Message:  {'timeuuid_id': 'c15e6b39-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:28', 'total': 14, 'car': 1, 'bus': 0, 'truck': 2, 'jeepney': 1, 'bike': 5, 'tryke': 3, 'others': 2}
-Preparing message: 478
-Message:  {'timeuuid_id': 'c2911c94-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:29', 'total': 14, 'car': 4, 'bus': 0, 'truck': 1, 'jeepney': 2, 'bike': 2, 'tryke': 3, 'others': 2}
-Preparing message: 479
-Message:  {'timeuuid_id': 'c2911c95-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:30', 'total': 4, 'car': 0, 'bus': 1, 'truck': 1, 'jeepney': 0, 'bike': 0, 'tryke': 0, 'others': 2}
-Preparing message: 480
-Message:  {'timeuuid_id': 'c3c333e0-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:31', 'total': 4, 'car': 1, 'bus': 1, 'truck': 0, 'jeepney': 2, 'bike': 0, 'tryke': 0, 'others': 0}
-Preparing message: 481
-Message:  {'timeuuid_id': 'c3c333e1-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:32', 'total': 9, 'car': 3, 'bus': 1, 'truck': 2, 'jeepney': 1, 'bike': 1, 'tryke': 0, 'others': 1}
-Preparing message: 482
-Message:  {'timeuuid_id': 'c4f58d08-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:33', 'total': 9, 'car': 4, 'bus': 2, 'truck': 1, 'jeepney': 0, 'bike': 2, 'tryke': 0, 'others': 0}
-Preparing message: 483
-Message:  {'timeuuid_id': 'c4f58d09-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:34', 'total': 11, 'car': 3, 'bus': 1, 'truck': 0, 'jeepney': 1, 'bike': 4, 'tryke': 1, 'others': 1}
-Preparing message: 484
-Message:  {'timeuuid_id': 'c62850fc-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:35', 'total': 7, 'car': 0, 'bus': 0, 'truck': 2, 'jeepney': 1, 'bike': 2, 'tryke': 0, 'others': 2}
-Preparing message: 485
-Message:  {'timeuuid_id': 'c62850fd-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:36', 'total': 13, 'car': 2, 'bus': 1, 'truck': 1, 'jeepney': 1, 'bike': 5, 'tryke': 1, 'others': 2}
-Preparing message: 486
-Message:  {'timeuuid_id': 'c75b00a0-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:37', 'total': 8, 'car': 1, 'bus': 1, 'truck': 1, 'jeepney': 1, 'bike': 1, 'tryke': 2, 'others': 1}
-Preparing message: 487
-Message:  {'timeuuid_id': 'c75b00a1-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:38', 'total': 10, 'car': 2, 'bus': 1, 'truck': 1, 'jeepney': 2, 'bike': 1, 'tryke': 3, 'others': 0}
-Preparing message: 488
-Message:  {'timeuuid_id': 'c88db42c-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:39', 'total': 11, 'car': 0, 'bus': 1, 'truck': 2, 'jeepney': 1, 'bike': 5, 'tryke': 0, 'others': 2}
-Preparing message: 489
-Message:  {'timeuuid_id': 'c88db42d-be7c-11f0-b60a-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:32:40', 'total': 11, 'car': 3, 'bus': 1, 'truck': 1, 'jeepney': 2, 'bike': 1, 'tryke': 2, 'others': 1}
-Preparing message: 490
+Message:  {'timeuuid_id': '07235179-be7e-11f0-b688-a33472a649f6', 'lgu_code': '1200', 'sensor_id': 'sensor_8', 'date_saved': '11/11/2025', 'time_saved': '05:41:35', 'total': 6, 'car': 0, 'bus': 1, 'truck': 1, 'jeepney': 2, 'bike': 2, 'tryke': 0, 'others': 0}
